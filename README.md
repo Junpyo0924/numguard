@@ -33,7 +33,7 @@ the weighted 20% (95% interval 8–53%). The interval is wide because few errors
   (interval 0.0–0.6%), against 4.8% for Gemini 3.5 Flash-Lite (1.8–8.9%). Seven of Claude's nine cases were sums
   it had worked out itself, correctly, which the filing does not state.
 - **Unit conversion is where figures break.** Figures that needed a 억/조 to billion/trillion conversion were wrong
-  8.8% of the time, others 1.4% (odds ratio 4.7, interval 2.3–9.4).
+  8.7% of the time, others 1.4% (odds ratio 4.7, interval 2.3–9.4).
 - **A stricter prompt backfired.** In one prompt the model picks a source figure by its id and code fills in the
   number. It was meant to remove errors. Gemini chose wrong ids, and its error rate rose from 1.2% to 13.1%
   (difference 0.1 to 28.6 points). Claude made no error with it, but stated fewer figures at 1.8 times the cost.

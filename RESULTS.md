@@ -312,7 +312,7 @@ correct sums), GPT-6.2-sol no error in 66, Gemini 3.5 Flash-Lite 2.9% [0.3, 7.9]
 | Claude, errors/spans | 3/53 | 2/50 | 0/47 | 4/54 |
 | Gemini, errors/spans | 7/45 | 6/45 | 12/48 | 6/49 |
 | Gemini, rate | 1.2% | 3.4% | 13.1% | 3.5% |
-| Gemini, minus P0 (points) | – | +2.2 [−2.9, 9.9] | +11.9 [0.1, 28.6] | +2.4 [−3.5, 9.2] |
+| Gemini, minus P0 (points) | – | +2.2 [−2.9, 9.9] | +11.9 [0.1, 28.6] | +2.3 [−3.5, 9.2] |
 
 Most groups have fewer than 10 errors: no ranking. No Claude difference is distinguishable from 0.
 
