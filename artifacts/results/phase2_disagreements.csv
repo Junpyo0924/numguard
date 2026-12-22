@@ -1,0 +1,110 @@
+rcept_no,span_id,segment,surface,qtype,status,residual,legacy_flag
+20261127800973,en13,full:8,September 2015,period,unsupported,1.0,False
+20261019800435,en2,headline,98%,percent,unsupported,0.0034573927191376857,False
+20260917800315,en3,full:3,₩8 trillion,currency,unsupported,3999999999999.0,False
+20261113801151,en14,full:9,12,plain,unsupported,0.09090909090909091,False
+20261030800184,en9,summary,27.9%,percent,sign_mismatch,0.0,False
+20261030800184,en10,summary,30.3%,percent,sign_mismatch,0.0,False
+20261119800082,en14,full:8,₩100m,currency,unsupported,0.999725425590335,False
+20261030800228,en14,full:8,₩100m,currency,unsupported,0.9997197309417041,False
+20260928800496,en14,full:8,₩100m,currency,unsupported,0.9998529411764706,False
+20261202800686,en8,full:9,2025,year,unsupported,1.0,False
+20260909000045,en44,full:13,11-12,date,unsupported,14.0,False
+20261020800241,en14,full:9,September 2026,period,unsupported,1.0,False
+20261027000277,en36,full:14,5-18,date,unsupported,57.0,False
+20261027000277,en51,full:22,10-11,date,unsupported,16.0,False
+20261204800602,en13,full:12,3-28,date,unsupported,88.0,False
+20261117800119,en16,full:3,2027,year,unsupported,2.0,False
+20261117800119,en18,full:3,2027,year,unsupported,2.0,False
+20261117800119,en22,full:4,2027,year,unsupported,2.0,False
+20261104800110,en2,summary,71.9%,percent,sign_mismatch,0.0,False
+20261104800110,en11,full:13,71.9%,percent,sign_mismatch,0.0,False
+20261127801130,en5,full:2,December 31,date,unsupported,34.0,False
+20260911800557,en23,full:19,5-22,date,unsupported,110.0,False
+20261007800667,en1,full:2,0,plain,unsupported,1.0,False
+20261126800570,en8,summary,Q1 2027,period,unsupported,1.0,False
+20261126800570,en23,full:5,Q1 2027,period,unsupported,1.0,False
+20260910800468,en20,full:11,2026-09-09,date,unsupported,1.0,False
+20261105000555,en74,full:17,"37,999,178",plain,sign_mismatch,0.0,False
+20261026000150,en34,full:15,"₩5,257,339 million",currency,scale_mismatch,999999.0,False
+20261026000150,en36,full:16,"₩1,629,676 million",currency,scale_mismatch,999999.0,False
+20261026000150,en38,full:17,"₩3,066,097 million",currency,scale_mismatch,999999.0,False
+20261026000150,en40,full:18,"₩5,846 million",currency,scale_mismatch,999999.0,False
+20261026000150,en42,full:19,"₩555,720 million",currency,scale_mismatch,999999.0,False
+20261026000150,en46,full:21,"₩116,373 million",currency,scale_mismatch,999999.0,False
+20261026000150,en48,full:22,"₩154,165 million",currency,scale_mismatch,999999.0,False
+20261026000150,en57,full:24,"₩225,182 million",currency,scale_mismatch,999999.0,False
+20261208000290,en28,full:8,5-13,date,unsupported,210.0,False
+20261204000185,en30,full:20,5-18,date,unsupported,263.0,False
+20261204000185,en38,full:21,5-18,date,unsupported,198.0,False
+20261203800651,en22,full:20,5-18,date,unsupported,137.0,False
+20261203000419,en23,full:20,5-18,date,unsupported,137.0,False
+20261113800506,en3,summary,80.1%,percent,scale_mismatch,800.0,False
+20261113800506,en15,full:7,80.1%,percent,scale_mismatch,800.0,False
+20261029800099,en5,summary,₩195.00tn,currency,unsupported,0.0012804097311139564,False
+20261029800099,en7,summary,₩107.40tn,currency,unsupported,0.012867647058823529,False
+20261029800099,en13,full:2,₩195.00tn,currency,unsupported,0.0012804097311139564,False
+20261029800099,en16,full:3,₩500.37tn,currency,unsupported,0.0005193456245131135,False
+20261029800099,en19,full:4,₩107.40tn,currency,unsupported,0.00037230081906180194,False
+20261029800099,en22,full:5,₩254.13tn,currency,unsupported,0.00015737498524609513,False
+20261012800767,en12,full:4,"1,300,000",plain,scale_mismatch,0.999,False
+20261207800852,en17,full:12,August 4,date,unsupported,125.0,False
+20261130001597,en52,full:8,5-13,date,unsupported,13.0,False
+20261130001597,en284,full:48,₩540.8bn,currency,sign_mismatch,0.0,False
+20261130001597,en301,full:49,₩152.0bn,currency,sign_mismatch,0.0,False
+20261130001597,en306,full:49,₩676.4bn,currency,sign_mismatch,0.0,False
+20261209800092,en24,full:8,₩100m,currency,unsupported,0.999968965303209,False
+20261111800585,en4,summary,₩392.6bn,currency,scale_mismatch,999996.4528847354,False
+20261111800585,en6,summary,₩273.0bn,currency,scale_mismatch,999852.5013184882,False
+20261111800585,en8,summary,₩1.07tn,currency,scale_mismatch,996233.7911258757,False
+20261111800585,en13,full:2,₩392.601bn,currency,scale_mismatch,999999.0,False
+20261111800585,en15,full:2,"₩1,472.59bn",currency,scale_mismatch,999999.0,False
+20261111800585,en18,full:3,₩273.04bn,currency,scale_mismatch,999999.0,False
+20261111800585,en20,full:3,"₩1,074.044bn",currency,scale_mismatch,999999.0,False
+20261111800585,en23,full:4,₩272.582bn,currency,scale_mismatch,999999.0,False
+20261111800585,en25,full:4,"₩1,071.564bn",currency,scale_mismatch,999999.0,False
+20261111800559,en4,summary,₩1.91tn,currency,scale_mismatch,998341.0204769879,False
+20261111800559,en6,summary,₩2.35tn,currency,scale_mismatch,1000343.373871686,False
+20261111800559,en14,full:2,"₩2,349.191bn",currency,scale_mismatch,999999.0,False
+20261111800559,en16,full:2,"₩7,713.089bn",currency,scale_mismatch,999999.0,False
+20261111800559,en19,full:3,"₩1,913.172bn",currency,scale_mismatch,999999.0,False
+20261111800559,en21,full:3,"₩5,840.149bn",currency,scale_mismatch,999999.0,False
+20261111800559,en24,full:4,"₩1,907.46bn",currency,scale_mismatch,999999.0,False
+20261111800559,en26,full:4,"₩5,792.05bn",currency,scale_mismatch,999999.0,False
+20261027800047,en4,summary,"₩1,500.0bn",currency,scale_mismatch,99999999.0,False
+20261027800047,en6,summary,₩510.0bn,currency,scale_mismatch,99999999.0,False
+20261027800047,en15,full:1,"₩1,500.0bn",currency,scale_mismatch,99999999.0,False
+20261027800047,en17,full:1,"₩4,038.7bn",currency,scale_mismatch,99999999.0,False
+20261027800047,en20,full:1,₩510.0bn,currency,scale_mismatch,99999999.0,False
+20261027800047,en22,full:1,"₩1,283.7bn",currency,scale_mismatch,99999999.0,False
+20261028800211,en67,full:7,₩10bn,currency,scale_mismatch,0.9903446944095781,False
+20261028800199,en78,full:8,₩10bn,currency,scale_mismatch,0.9903836907394942,False
+20261028800266,en17,full:2,"₩23,827.0bn",currency,scale_mismatch,99999999.0,False
+20261028800266,en19,full:3,"₩71,380.7bn",currency,scale_mismatch,71380699.0,False
+20261105800303,en10,full:0,100 million won,currency,unsupported,0.84375,False
+20261104800085,en10,full:0,100 million won,currency,unsupported,0.588477366255144,False
+20261104800081,en9,full:0,100 million won,currency,unsupported,0.05660377358490566,False
+20261112801045,en16,full:1,"₩8,071.919bn",currency,scale_mismatch,999999.0,False
+20261112801045,en22,full:2,"₩1,622.284bn",currency,scale_mismatch,999999.0,False
+20261112801045,en26,full:3,"₩1,846.685bn",currency,scale_mismatch,999999.0,False
+20261020000004,en73,full:37,2023,plain,scale_mismatch,1010.5,False
+20261019000134,en0,headline,₩358.4bn,currency,scale_mismatch,1000038.0640259385,False
+20261019000134,en1,summary,₩358.4bn,currency,scale_mismatch,1000038.0640259385,False
+20261019000134,en7,full:4,₩358.386bn,currency,scale_mismatch,999999.0,False
+20261111800831,en3,summary,₩392.6bn,currency,scale_mismatch,1000077.9670096212,False
+20261111800831,en5,summary,₩238.6bn,currency,scale_mismatch,1000120.5571045936,False
+20261111800831,en10,full:1,₩392.569bn,currency,scale_mismatch,999999.0,False
+20261111800831,en12,full:1,"₩1,843.743bn",currency,scale_mismatch,999999.0,False
+20261111800831,en14,full:2,₩238.571bn,currency,scale_mismatch,999999.0,False
+20261111800831,en16,full:2,"₩1,396.537bn",currency,scale_mismatch,999999.0,False
+20261111800831,en18,full:3,₩238.615bn,currency,scale_mismatch,999999.0,False
+20261111800831,en20,full:3,"₩1,395.05bn",currency,scale_mismatch,999999.0,False
+20261210800145,en13,full:10,₩100m,currency,unsupported,0.9997883149872989,False
+20261210800165,en44,full:9,7,plain,sign_mismatch,0.0,False
+20261210000604,en92,full:18,₩0.9bn,currency,scale_mismatch,10226.272727272728,False
+20261210800977,en41,full:17,5-22,date,unsupported,202.0,False
+20261211800354,en19,full:10,November 2026,period,unsupported,1.0,False
+20261211801339,en16,full:12,30,plain,unsupported,0.0196078431372549,False
+20261214800337,en6,full:2,December 31,date,unsupported,17.0,False
+20261214800583,en1,summary,12-31,date,unsupported,17.0,False
+20261214800583,en5,full:3,12-31,date,unsupported,17.0,False

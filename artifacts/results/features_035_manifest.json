@@ -1,0 +1,100 @@
+{
+  "spans_dir": "data/eval_035",
+  "engine_version": [
+    "0.3.5"
+  ],
+  "rows": 103131,
+  "columns": [
+    "rcept_no",
+    "run_id",
+    "span_id",
+    "start",
+    "end",
+    "qtype",
+    "segment_kind",
+    "position",
+    "decimals",
+    "sign",
+    "neg_cue",
+    "is_range_part",
+    "year_inferred",
+    "scale_conversion_required",
+    "ko_in_table",
+    "alignment_cost",
+    "n_candidates",
+    "context_sim",
+    "scale_k",
+    "status",
+    "sc_agree",
+    "sc_contradict",
+    "generator",
+    "prompt",
+    "log_magnitude",
+    "has_currency",
+    "aligner_flag",
+    "log_residual",
+    "sc_available",
+    "n_spans_in_summary",
+    "output_len",
+    "n_full_items",
+    "category",
+    "rcept_dt",
+    "is_amendment",
+    "text_len",
+    "n_ko_spans",
+    "numeric_density",
+    "table_share",
+    "n_unit_headers",
+    "n_distinct_unit_headers",
+    "has_triangle",
+    "n_scale_word_spans"
+  ],
+  "rows_per_run": {
+    "frontier_a:claude-opus-5-5|P0": 18229,
+    "frontier_a:claude-opus-5-5|P1": 6441,
+    "frontier_a:claude-opus-5-5|P2": 4886,
+    "frontier_a:claude-opus-5-5|P3": 6151,
+    "frontier_b:gpt-6.2-sol|P0": 11076,
+    "low_cost:gemini-3.5-flash-lite|P0": 9402,
+    "low_cost:gemini-3.5-flash-lite|P1": 4278,
+    "low_cost:gemini-3.5-flash-lite|P2": 2822,
+    "low_cost:gemini-3.5-flash-lite|P3": 3333,
+    "open_weight:qwen3:14b|P0": 7460,
+    "seoultape_prod|kmarket_translate_v1": 29053
+  },
+  "summaries_per_run": {
+    "frontier_a:claude-opus-5-5|P0": 487,
+    "frontier_a:claude-opus-5-5|P1": 163,
+    "frontier_a:claude-opus-5-5|P2": 163,
+    "frontier_a:claude-opus-5-5|P3": 163,
+    "frontier_b:gpt-6.2-sol|P0": 324,
+    "low_cost:gemini-3.5-flash-lite|P0": 487,
+    "low_cost:gemini-3.5-flash-lite|P1": 163,
+    "low_cost:gemini-3.5-flash-lite|P2": 163,
+    "low_cost:gemini-3.5-flash-lite|P3": 163,
+    "open_weight:qwen3:14b|P0": 322,
+    "seoultape_prod|kmarket_translate_v1": 689
+  },
+  "self_consistency": {
+    "rows_with_value": 3698,
+    "filings": 159,
+    "sc_agree_distribution": {
+      "0.0": 219,
+      "0.333": 281,
+      "0.667": 696,
+      "1.0": 2502
+    },
+    "sc_contradict_distribution": {
+      "0.0": 3539,
+      "0.333": 105,
+      "0.667": 33,
+      "1.0": 21
+    }
+  },
+  "null_counts": {
+    "sc_agree": 99433,
+    "sc_contradict": 99433,
+    "category": 146
+  },
+  "sha256": "93dff7f7eeb8427a44687ff37a572ad562adb0d351b07d13b3f858d0664e5fff"
+}

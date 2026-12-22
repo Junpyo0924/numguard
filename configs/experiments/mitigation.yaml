@@ -1,0 +1,8 @@
+name: mitigation
+description: Held-out mitigation set — P0..P3 on one frontier and one cheap model.
+filings: mitigation
+roles: [frontier_a, low_cost]
+patterns: [P0, P1, P2, P3]
+samples: 1
+temperature: 0.0
+max_tokens: 6000

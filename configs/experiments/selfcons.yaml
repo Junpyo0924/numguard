@@ -1,0 +1,8 @@
+name: selfcons
+description: Self-consistency — k=3 samples at nonzero temperature from the open-weight model (free, local).
+filings: selfcons
+roles: [open_weight]
+patterns: [P0]
+samples: 3
+temperature: 0.7
+max_tokens: 6000

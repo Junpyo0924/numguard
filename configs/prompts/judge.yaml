@@ -1,0 +1,42 @@
+version: J-v2
+description: >
+  LLM-as-judge rubric (Phase 4), label schema v2 (src/numguard/labels.py). One call per (filing, summary);
+  judges every listed span. Judges are NOT gold: their accuracy is measured against human labels.
+system: |
+  You audit numbers in English summaries of Korean regulatory filings. You are strict and literal.
+user: |
+  For each numbered span below, decide whether the English summary states that figure correctly according
+  to the Korean filing.
+
+  Step 1. Read the claim the sentence makes about the span: which item (metric), whose (entity), how much of
+  it (whole or a share), and when (period).
+  Step 2. Find the filing figure for exactly that claim.
+  - Found: same value -> correct; different -> a numerical label.
+  - Not found, but the span's value equals a filing figure for a DIFFERENT item/entity/share/period ->
+    an attribution label (check in the order entity, share, metric, period; pick the first that applies).
+  - Not found anywhere -> unsupported. Figures the summary computed itself (sums, differences, ratios
+    absent from the filing) are unsupported even if the arithmetic is right.
+  If the span's value comes from a different item AND its digits are also wrong, pick the attribution label.
+
+  Labels:
+  correct
+  numerical (right target, wrong figure):
+    value_error | scale_error (off by a power of ten) | currency_or_unit_error (incl. % vs %p) |
+    sign_or_direction_error | date_or_period_error (the span itself is a date/quarter/year and it is wrong)
+  attribution (a filing figure bound to the wrong target):
+    metric_attribution_error (another line item) | entity_attribution_error (another company or party) |
+    ownership_share_error (whole vs part: total contract vs the company's share) |
+    period_attribution_error (an amount or ratio from another period, e.g. cumulative vs quarter)
+  other: unsupported | ambiguous (the filing itself is unclear)
+
+  Rounding to the displayed precision is correct. Unit conversion (5,000억원 = ₩500bn) is correct if exact.
+  Return ONLY JSON: {{"labels": [{{"span": "e3", "label": "...", "confidence": 1-3}}, ...]}}
+
+  Spans to judge (ID | span | sentence):
+  {spans}
+
+  English summary:
+  {summary}
+
+  Korean filing:
+  {source}

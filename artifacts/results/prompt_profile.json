@@ -1,0 +1,304 @@
+{
+  "claude-opus-5-5|P0": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 1743.0,
+      "output_tokens": 928.0,
+      "latency_s": 8.797,
+      "figures_stated": 15.0,
+      "n_spans": 23.0
+    },
+    "mean": {
+      "input_tokens": 2118.55,
+      "output_tokens": 1139.53,
+      "latency_s": 10.3,
+      "figures_stated": 24.67,
+      "n_spans": 37.14
+    },
+    "list_price_usd_per_100": 3.13
+  },
+  "claude-opus-5-5|P1": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 2738.0,
+      "output_tokens": 1057.0,
+      "latency_s": 10.322,
+      "figures_stated": 15.0,
+      "n_spans": 23.0
+    },
+    "mean": {
+      "input_tokens": 3386.88,
+      "output_tokens": 1171.54,
+      "latency_s": 11.15,
+      "figures_stated": 25.75,
+      "n_spans": 39.52
+    },
+    "list_price_usd_per_100": 3.7,
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 1268.33,
+        "lo": 1144.09,
+        "hi": 1405.06
+      },
+      "output_tokens": {
+        "mean": 32.01,
+        "lo": -16.82,
+        "hi": 80.72
+      },
+      "latency_s": {
+        "mean": 0.85,
+        "lo": 0.48,
+        "hi": 1.25
+      },
+      "figures_stated": {
+        "mean": 1.07,
+        "lo": 0.67,
+        "hi": 1.49
+      },
+      "n_spans": {
+        "mean": 2.37,
+        "lo": 1.49,
+        "hi": 3.23
+      }
+    }
+  },
+  "claude-opus-5-5|P2": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 3038.0,
+      "output_tokens": 1594.0,
+      "latency_s": 18.631,
+      "figures_stated": 14.0,
+      "n_spans": 19.0
+    },
+    "mean": {
+      "input_tokens": 3688.26,
+      "output_tokens": 2014.57,
+      "latency_s": 73.29,
+      "figures_stated": 22.02,
+      "n_spans": 29.98
+    },
+    "list_price_usd_per_100": 5.5,
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 1569.72,
+        "lo": 1394.68,
+        "hi": 1758.55
+      },
+      "output_tokens": {
+        "mean": 875.04,
+        "lo": 775.64,
+        "hi": 975.38
+      },
+      "latency_s": {
+        "mean": 62.99,
+        "lo": 23.11,
+        "hi": 134.97
+      },
+      "figures_stated": {
+        "mean": -2.65,
+        "lo": -3.69,
+        "hi": -1.77
+      },
+      "n_spans": {
+        "mean": -7.17,
+        "lo": -8.78,
+        "hi": -5.74
+      }
+    }
+  },
+  "claude-opus-5-5|P3": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 4196.0,
+      "output_tokens": 1975.0,
+      "latency_s": 18.716,
+      "figures_stated": 15.0,
+      "n_spans": 22.0
+    },
+    "mean": {
+      "input_tokens": 5034.41,
+      "output_tokens": 2354.6,
+      "latency_s": 22.18,
+      "figures_stated": 24.85,
+      "n_spans": 37.74
+    },
+    "list_price_usd_per_100": 6.72,
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 2915.87,
+        "lo": 2560.36,
+        "hi": 3505.08
+      },
+      "output_tokens": {
+        "mean": 1215.07,
+        "lo": 1101.44,
+        "hi": 1332.43
+      },
+      "latency_s": {
+        "mean": 11.87,
+        "lo": 10.51,
+        "hi": 13.44
+      },
+      "figures_stated": {
+        "mean": 0.18,
+        "lo": -0.21,
+        "hi": 0.64
+      },
+      "n_spans": {
+        "mean": 0.6,
+        "lo": -0.09,
+        "hi": 1.35
+      }
+    }
+  },
+  "gemini-3.5-flash-lite|P0": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 869.0,
+      "output_tokens": 368.0,
+      "latency_s": 1.603,
+      "figures_stated": 11.0,
+      "n_spans": 16.0
+    },
+    "mean": {
+      "input_tokens": 1186.15,
+      "output_tokens": 390.3,
+      "latency_s": 1.88,
+      "figures_stated": 13.87,
+      "n_spans": 19.76
+    }
+  },
+  "gemini-3.5-flash-lite|P1": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 1687.0,
+      "output_tokens": 375.0,
+      "latency_s": 3.93,
+      "figures_stated": 12.0,
+      "n_spans": 17.0
+    },
+    "mean": {
+      "input_tokens": 2347.46,
+      "output_tokens": 456.97,
+      "latency_s": 4.07,
+      "figures_stated": 17.38,
+      "n_spans": 26.25
+    },
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 1161.31,
+        "lo": 1030.89,
+        "hi": 1287.24
+      },
+      "output_tokens": {
+        "mean": 66.67,
+        "lo": 44.21,
+        "hi": 89.14
+      },
+      "latency_s": {
+        "mean": 2.18,
+        "lo": 1.82,
+        "hi": 2.52
+      },
+      "figures_stated": {
+        "mean": 3.52,
+        "lo": 2.26,
+        "hi": 4.87
+      },
+      "n_spans": {
+        "mean": 6.48,
+        "lo": 4.44,
+        "hi": 8.67
+      }
+    }
+  },
+  "gemini-3.5-flash-lite|P2": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 1837.0,
+      "output_tokens": 670.0,
+      "latency_s": 6.962,
+      "figures_stated": 10.0,
+      "n_spans": 13.0
+    },
+    "mean": {
+      "input_tokens": 2465.82,
+      "output_tokens": 772.34,
+      "latency_s": 7.19,
+      "figures_stated": 13.09,
+      "n_spans": 17.31
+    },
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 1279.66,
+        "lo": 1150.55,
+        "hi": 1420.4
+      },
+      "output_tokens": {
+        "mean": 382.04,
+        "lo": 328.89,
+        "hi": 442.68
+      },
+      "latency_s": {
+        "mean": 5.31,
+        "lo": 4.53,
+        "hi": 6.2
+      },
+      "figures_stated": {
+        "mean": -0.78,
+        "lo": -1.61,
+        "hi": 0.08
+      },
+      "n_spans": {
+        "mean": -2.45,
+        "lo": -3.68,
+        "hi": -1.36
+      }
+    }
+  },
+  "gemini-3.5-flash-lite|P3": {
+    "n_filings": 163,
+    "median": {
+      "input_tokens": 2074.0,
+      "output_tokens": 730.0,
+      "latency_s": 3.6470000000000002,
+      "figures_stated": 11.0,
+      "n_spans": 16.0
+    },
+    "mean": {
+      "input_tokens": 2722.79,
+      "output_tokens": 796.44,
+      "latency_s": 4.62,
+      "figures_stated": 14.13,
+      "n_spans": 20.45
+    },
+    "diff_vs_P0": {
+      "input_tokens": {
+        "mean": 1536.63,
+        "lo": 1299.46,
+        "hi": 1937.58
+      },
+      "output_tokens": {
+        "mean": 406.14,
+        "lo": 379.09,
+        "hi": 434.29
+      },
+      "latency_s": {
+        "mean": 2.74,
+        "lo": 2.32,
+        "hi": 3.18
+      },
+      "figures_stated": {
+        "mean": 0.26,
+        "lo": -0.34,
+        "hi": 0.93
+      },
+      "n_spans": {
+        "mean": 0.69,
+        "lo": -0.29,
+        "hi": 1.6
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+version: P0-v1
+pattern: P0
+description: Baseline. Summarize in English.
+user: |
+  {output_schema}
+
+  Filing (Korean):
+  {source}

@@ -1,0 +1,8 @@
+# Hard cap on total LLM spend for the whole project (USD). The client wrapper refuses
+# any call that would push logged spend over this cap.
+# 2026-12-15: OpenAI prepaid balance was $6.70 after $3.05 spent → cap at 9.50 so a run never
+# fails half-way for lack of credit (project ceiling stays $50).
+cap_usd: 9.50
+# Safety margin applied to dry-run estimates (output length is uncertain).
+estimate_multiplier: 1.3
+log_path: artifacts/llm_calls.jsonl

@@ -1,0 +1,107 @@
+{
+  "run_id": "frontier_b:gpt-6.2-sol|P0-v1|0",
+  "heldout_excluded": true,
+  "engine_old": [
+    "0.3.4"
+  ],
+  "engine_new": [
+    "0.3.5"
+  ],
+  "n_spans_old": 11235,
+  "n_spans_new": 11235,
+  "n_spans_matched": 11235,
+  "n_spans_old_only": 0,
+  "n_spans_new_only": 0,
+  "n_status_changed_matched": 13,
+  "status_old_counts": {
+    "exact": 9859,
+    "within_rounding": 1280,
+    "unsupported": 44,
+    "sign_mismatch": 41,
+    "scale_mismatch": 11
+  },
+  "status_new_counts": {
+    "exact": 9872,
+    "within_rounding": 1280,
+    "unsupported": 44,
+    "sign_mismatch": 28,
+    "scale_mismatch": 11
+  },
+  "status_transitions_matched": {
+    "sign_mismatch->exact": 13
+  },
+  "flagged_filings_old": 39,
+  "flagged_filings_new": 36,
+  "flagged_filings_both": 36,
+  "flagged_filings_old_only": 3,
+  "flagged_filings_new_only": 0,
+  "flag_rates_by_generator_new_engine": {
+    "frontier_a:claude-opus-5-5": {
+      "n_filings": 390,
+      "flagged_filings": 46,
+      "flagged_filing_share": 0.1179,
+      "n_spans": 14802,
+      "flagged_spans": 88,
+      "flagged_span_share": 0.0059,
+      "flagged_spans_by_status": {
+        "unsupported": 59,
+        "scale_mismatch": 21,
+        "sign_mismatch": 8
+      }
+    },
+    "frontier_b:gpt-6.2-sol": {
+      "n_filings": 324,
+      "flagged_filings": 36,
+      "flagged_filing_share": 0.1111,
+      "n_spans": 11235,
+      "flagged_spans": 83,
+      "flagged_span_share": 0.0074,
+      "flagged_spans_by_status": {
+        "unsupported": 44,
+        "sign_mismatch": 28,
+        "scale_mismatch": 11
+      }
+    },
+    "low_cost:gemini-3.5-flash-lite": {
+      "n_filings": 487,
+      "flagged_filings": 78,
+      "flagged_filing_share": 0.1602,
+      "n_spans": 9596,
+      "flagged_spans": 153,
+      "flagged_span_share": 0.0159,
+      "flagged_spans_by_status": {
+        "unsupported": 82,
+        "scale_mismatch": 61,
+        "sign_mismatch": 8,
+        "type_mismatch": 2
+      }
+    },
+    "open_weight:qwen3:14b": {
+      "n_filings": 322,
+      "flagged_filings": 118,
+      "flagged_filing_share": 0.3665,
+      "n_spans": 7919,
+      "flagged_spans": 846,
+      "flagged_span_share": 0.1068,
+      "flagged_spans_by_status": {
+        "scale_mismatch": 735,
+        "unsupported": 97,
+        "sign_mismatch": 13,
+        "type_mismatch": 1
+      }
+    },
+    "seoultape_prod": {
+      "n_filings": 689,
+      "flagged_filings": 51,
+      "flagged_filing_share": 0.074,
+      "n_spans": 29747,
+      "flagged_spans": 100,
+      "flagged_span_share": 0.0034,
+      "flagged_spans_by_status": {
+        "unsupported": 46,
+        "scale_mismatch": 45,
+        "sign_mismatch": 9
+      }
+    }
+  }
+}

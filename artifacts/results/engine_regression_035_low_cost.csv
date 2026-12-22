@@ -1,0 +1,10 @@
+rcept_no,segment,start,end,surface,qtype_old,qtype_new,status_old,status_new,in
+20261029800321,full:1,488,494,37.60%,percent,percent,sign_mismatch,exact,both
+20261029800321,full:2,610,615,4.54%,percent,percent,sign_mismatch,exact,both
+20261029800568,full:2,611,616,25.3%,percent,percent,sign_mismatch,exact,both
+20261029800568,full:3,746,751,41.2%,percent,percent,sign_mismatch,exact,both
+20261029800568,full:4,918,923,15.1%,percent,percent,sign_mismatch,exact,both
+20261029800690,full:1,575,580,11.1%,percent,percent,sign_mismatch,exact,both
+20261029800690,full:3,790,795,25.4%,percent,percent,sign_mismatch,exact,both
+20261030800659,full:1,550,555,16.2%,percent,percent,sign_mismatch,exact,both
+20261112800507,full:2,778,783,40.1%,percent,percent,sign_mismatch,exact,both

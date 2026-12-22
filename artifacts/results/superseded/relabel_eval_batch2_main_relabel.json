@@ -1,0 +1,401 @@
+{
+  "batch": "batch2_main_relabel",
+  "relabel_of": "batch2_main",
+  "design": {
+    "error": {
+      "pool": 63,
+      "n": 63
+    },
+    "correct_flagged": {
+      "pool": 40,
+      "n": 10
+    },
+    "correct_unflagged": {
+      "pool": 163,
+      "n": 10
+    }
+  },
+  "excluded_not_blind": [],
+  "dwell_ms_median": 1793.0,
+  "n": 83,
+  "n_rounded": {
+    "first": 0,
+    "second": 6
+  },
+  "label_agreement": 30,
+  "kappa_label": 0.18279769645179256,
+  "kappa_error": 0.03724994251552072,
+  "strata": {
+    "correct_flagged": {
+      "n": 10,
+      "pool": 40,
+      "label_agreement": 9,
+      "correct_to_error": 1,
+      "error_to_correct": 0,
+      "missed_rate": {
+        "estimate": 0.1,
+        "lo": 0.0025285785444617848,
+        "hi": 0.4450161170281954
+      },
+      "missed_est": {
+        "estimate": 4.0,
+        "lo": 0.10114314177847139,
+        "hi": 17.800644681127814
+      }
+    },
+    "correct_unflagged": {
+      "n": 10,
+      "pool": 163,
+      "label_agreement": 10,
+      "correct_to_error": 0,
+      "error_to_correct": 0,
+      "missed_rate": {
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 0.3084971078187608
+      },
+      "missed_est": {
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 50.285028574458
+      }
+    },
+    "error": {
+      "n": 63,
+      "pool": 63,
+      "label_agreement": 11,
+      "correct_to_error": 0,
+      "error_to_correct": 52,
+      "missed_rate": {
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 0.05687235233201625
+      },
+      "missed_est": {
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 3.5829581969170237
+      }
+    }
+  },
+  "changed": [
+    {
+      "item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en56",
+      "relabel_stratum": "correct_flagged",
+      "first": "correct",
+      "second": "sign_or_direction_error"
+    },
+    {
+      "item_id": "batch2_main:20261127801130:open_weight:qwen3:14b|P0-v1|0:en3",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261019800494:frontier_b:gpt-6.2-sol|P0-v1|0:en8",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261019800494:frontier_b:gpt-6.2-sol|P0-v1|0:en43",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261111800559:frontier_a:claude-opus-5-5|P0-v1|0:en5",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261111800559:frontier_a:claude-opus-5-5|P0-v1|0:en17",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261111800559:frontier_a:claude-opus-5-5|P0-v1|0:en25",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261111800559:frontier_a:claude-opus-5-5|P0-v1|0:en28",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261027000277:frontier_a:claude-opus-5-5|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261209800092:frontier_b:gpt-6.2-sol|P0-v1|0:en15",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en27",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en51",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en70",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261214800337:frontier_b:gpt-6.2-sol|P0-v1|0:en6",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261214800337:frontier_b:gpt-6.2-sol|P0-v1|0:en8",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261008800004:open_weight:qwen3:14b|P0-v1|0:en25",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261103000268:low_cost:gemini-3.5-flash-lite|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261214800962:low_cost:gemini-3.5-flash-lite|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261214800962:low_cost:gemini-3.5-flash-lite|P0-v1|0:en3",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261014000434:open_weight:qwen3:14b|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261006800130:low_cost:gemini-3.5-flash-lite|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261214800962:frontier_b:gpt-6.2-sol|P0-v1|0:en19",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800228:open_weight:qwen3:14b|P0-v1|0:en25",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800228:open_weight:qwen3:14b|P0-v1|0:en35",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800228:open_weight:qwen3:14b|P0-v1|0:en45",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800228:open_weight:qwen3:14b|P0-v1|0:en52",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800053:low_cost:gemini-3.5-flash-lite|P0-v1|0:en1",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800053:low_cost:gemini-3.5-flash-lite|P0-v1|0:en4",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800053:low_cost:gemini-3.5-flash-lite|P0-v1|0:en11",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800053:low_cost:gemini-3.5-flash-lite|P0-v1|0:en28",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260915800149:low_cost:gemini-3.5-flash-lite|P0-v1|0:en0",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261116801515:frontier_b:gpt-6.2-sol|P0-v1|0:en82",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261027800518:frontier_a:claude-opus-5-5|P0-v1|0:en14",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800568:open_weight:qwen3:14b|P0-v1|0:en5",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800346:frontier_b:gpt-6.2-sol|P0-v1|0:en33",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800346:frontier_b:gpt-6.2-sol|P0-v1|0:en45",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800346:frontier_b:gpt-6.2-sol|P0-v1|0:en54",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261029800346:frontier_b:gpt-6.2-sol|P0-v1|0:en56",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260910800627:low_cost:gemini-3.5-flash-lite|P0-v1|0:en16",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260910800627:low_cost:gemini-3.5-flash-lite|P0-v1|0:en20",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261028800394:open_weight:qwen3:14b|P0-v1|0:en9",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261028800394:open_weight:qwen3:14b|P0-v1|0:en29",
+      "relabel_stratum": "error",
+      "first": "date_or_period_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261112800507:frontier_a:claude-opus-5-5|P0-v1|0:en69",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260914800417:frontier_b:gpt-6.2-sol|P0-v1|0:en4",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260914800417:frontier_b:gpt-6.2-sol|P0-v1|0:en19",
+      "relabel_stratum": "error",
+      "first": "sign_or_direction_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20260914800417:frontier_b:gpt-6.2-sol|P0-v1|0:en25",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800476:open_weight:qwen3:14b|P0-v1|0:en2",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800476:open_weight:qwen3:14b|P0-v1|0:en16",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800476:open_weight:qwen3:14b|P0-v1|0:en58",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261104800476:open_weight:qwen3:14b|P0-v1|0:en61",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261210800980:frontier_a:claude-opus-5-5|P0-v1|0:en16",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261210800980:frontier_a:claude-opus-5-5|P0-v1|0:en44",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    },
+    {
+      "item_id": "batch2_main:20261210800980:frontier_a:claude-opus-5-5|P0-v1|0:en52",
+      "relabel_stratum": "error",
+      "first": "value_error",
+      "second": "correct"
+    }
+  ]
+}

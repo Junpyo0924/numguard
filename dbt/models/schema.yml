@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: stg_filings
+    columns:
+      - name: rcept_no
+        tests: [unique, not_null]
+      - name: category
+        tests:
+          - accepted_values:
+              arguments:
+                values: [supply_contract, earnings, rumor_response, other_material, dividend, mna, cancellation,
+                         buyback, valueup, rights_issue, tender_offer, litigation, control_change,
+                         production_halt, convertible, major_holder_5pct, unknown]
+      - name: amendment_group
+        tests: [not_null]
+  - name: stg_texts
+    columns:
+      - name: rcept_no
+        tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_filings'), field: rcept_no}
+  - name: stg_summaries
+    columns:
+      - name: rcept_no
+        tests: [unique, not_null]
+  - name: stg_verifier
+    columns:
+      - name: rcept_no
+        tests: [unique, not_null]
+  - name: int_numeric_spans_ko
+    tests:
+      - unit_roundtrip
+      - span_within_text:
+          arguments: {text_model: ref('stg_texts')}
+    columns:
+      - name: ko_span_key
+        tests: [unique, not_null]
+      - name: rcept_no
+        tests:
+          - relationships:
+              arguments: {to: ref('stg_filings'), field: rcept_no}
+      - name: qtype
+        tests:
+          - accepted_values:
+              arguments:
+                values: [currency, percent, percentage_point, ratio, count, plain, date, period, year, ordinal]
+      - name: unit_source
+        tests:
+          - accepted_values:
+              arguments: {values: [inline, header, label, none]}
+  - name: int_numeric_spans_en
+    tests:
+      - unit_roundtrip
+    columns:
+      - name: en_span_key
+        tests: [unique, not_null]
+      - name: rcept_no
+        tests:
+          - relationships:
+              arguments: {to: ref('stg_filings'), field: rcept_no}
+      - name: ko_span_key
+        tests:
+          - relationships:
+              arguments: {to: ref('int_numeric_spans_ko'), field: ko_span_key}
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [exact, within_rounding, scale_mismatch, sign_mismatch, type_mismatch, unsupported]
+  - name: int_generation_runs
+    columns:
+      - name: generation_key
+        tests: [unique, not_null]
+  - name: mart_span_features
+    columns:
+      - name: en_span_key
+        tests: [unique, not_null]
+      - name: generator
+        tests: [not_null]
+  - name: mart_filing_features
+    columns:
+      - name: generation_key
+        tests: [unique, not_null]
+  - name: mart_generation_runs
+    columns:
+      - name: run_id
+        tests: [unique, not_null]

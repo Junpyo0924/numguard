@@ -1,0 +1,25 @@
+# Model IDs come from the providers' own model lists (artifacts/results/available_models.json,
+# `make models`) and from a live `claude -p` call; none are filled in from memory.
+# Decision 2026-12-14 (user): Claude via the user's Claude plan (claude CLI, no API key, $0 actual spend);
+# OpenAI prepaid credit (frontier B, judge 2); Gemini free tier (low cost); Ollama local (open weight).
+verified_at: "2026-12-14"
+roles:
+  frontier_a:  {provider: claude_cli, model_id: claude-opus-5-5}   # top tier
+  frontier_b:  {provider: openai, model_id: gpt-6.2-sol}            # mid tier (budget), see limitations
+  low_cost:    {provider: google, model_id: gemini-3.5-flash-lite}  # free tier; larger Gemini models were 429/503 on free tier
+  open_weight: {provider: ollama, model_id: "qwen3:14b"}
+  judge_1:     {provider: claude_cli, model_id: claude-opus-5-5}
+  judge_2:     {provider: openai, model_id: gpt-6.2-sol}
+  adjudicator: {provider: claude_cli, model_id: claude-opus-5-6}  # evidence-based reference labels (2026-12-22)
+# USD per 1M tokens, standard tier, short context (<=272K input).
+# Source: https://developers.openai.com/api/docs/pricing (read 2026-12-14; page shows no last-updated date).
+# Gemini: free tier, no billing account linked → $0 (artifacts/results/gemini_free_tier_probe.json).
+# claude_cli and ollama are treated as $0 by the client (FREE_PROVIDERS).
+prices:
+  gpt-6.2-sol:   {input_per_mtok: 2.00, output_per_mtok: 10.00}
+  gpt-6.1-terra: {input_per_mtok: 1.00, output_per_mtok: 5.00}
+  gpt-6-luna:    {input_per_mtok: 0.10, output_per_mtok: 0.50}
+  gpt-6.3-astra: {input_per_mtok: 8.00, output_per_mtok: 40.00}
+  gemini-3.5-flash-lite: {input_per_mtok: 0.0, output_per_mtok: 0.0}
+# The existing Seoul Tape summaries were produced with `claude -p` (Claude Code CLI)
+# with no model ID recorded. They are treated as a separate generator: "seoultape_prod".

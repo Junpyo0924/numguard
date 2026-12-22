@@ -1,0 +1,9 @@
+version: R-v1
+description: LLM-judge readability score for the fluency guard (Phase 3), validated against human ratings.
+user: |
+  Rate how readable and natural this English financial summary is for an investor, from 1 (hard to read,
+  awkward, broken) to 5 (clear, fluent, professional). Judge language only, not accuracy.
+  Return ONLY JSON: {{"score": 1-5, "reason": "<= 15 words"}}
+
+  Summary:
+  {summary}

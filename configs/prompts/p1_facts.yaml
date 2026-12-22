@@ -1,0 +1,17 @@
+version: P1-v2
+pattern: P1
+description: Pre-extracted facts. Numbers parsed and converted to English notation by the numguard parser.
+user: |
+  {output_schema}
+
+  The figures below were extracted from the filing and already converted to English notation by a
+  deterministic parser. When you state one of these figures, copy its English form exactly: the first form
+  in the headline and summary, the "bullet form" (when given) in the bullets. Write one form only. Do not
+  state any figure that is neither in this list nor in the filing. The source label is the Korean text just
+  before the figure; use it to tell which item the figure belongs to.
+
+  Extracted figures (source label → English form):
+  {facts}
+
+  Filing (Korean):
+  {source}

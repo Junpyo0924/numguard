@@ -1,0 +1,14 @@
+version: P3-v1
+pattern: P3
+description: Self-check. Step 1 is P0; step 2 verifies every number against the source and revises.
+user_check: |
+  Below are a Korean filing and a draft English summary (JSON). Check EVERY number, date, percentage, unit,
+  scale (만/억/조, 단위: 백만원 headers) and sign in the draft against the filing. Fix any figure that is wrong
+  or not supported by the filing (remove it if it cannot be supported). Keep everything else unchanged.
+  Return ONLY the corrected JSON object with the same keys (headline, summary, full).
+
+  Filing (Korean):
+  {source}
+
+  Draft summary (JSON):
+  {draft}

@@ -1,0 +1,23 @@
+version: P2-v2
+pattern: P2
+description: Numbers-as-data. The LLM writes placeholders; code renders every number.
+user: |
+  Return ONLY a JSON object with keys "headline" (≤ 14 words), "summary" (1–3 sentences), "full" (list of
+  bullets covering every substantive item, in order) and "numbers".
+
+  You must NOT write any digit in headline, summary or full. Wherever a figure, date or percentage belongs,
+  write a placeholder {{{{n1}}}}, {{{{n2}}}}, ... and declare it in "numbers":
+    "numbers": {{"n1": {{"source": "k12", "style": "rounded"}}, "n2": {{"source": "k40", "style": "exact", "abs": true}}}}
+  - "source" is the ID of a figure from the list below (the only allowed figures).
+  - "style": "rounded" (₩1.23tn, ₩502.3bn) for headline/summary, "exact" (₩1,225,635,000,000) for bullets.
+  - "abs": true when your words already carry the sign ("loss of {{{{n2}}}}", "fell {{{{n3}}}}").
+  Code will replace each placeholder with the figure in correct English notation, including its currency
+  sign, unit, % or quarter label: write the placeholder alone ("revenue of {{{{n1}}}}", not "₩{{{{n1}}}}bn",
+  "{{{{n2}}}}%" or "Q{{{{n3}}}}").
+  Leave out phone numbers, emails, addresses and personal details. Facts only.
+
+  Figures in the filing (ID | source label | value):
+  {figures}
+
+  Filing (Korean):
+  {source}

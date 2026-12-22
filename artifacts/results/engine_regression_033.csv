@@ -1,0 +1,75 @@
+rcept_no,segment,start,end,surface,qtype_old,qtype_new,status_old,status_new,in
+20260911800002,full:12,1011,1021,SAR 6.04bn,,currency,,exact,new_only
+20260911800002,full:12,1015,1016,6,plain,,exact,,old_only
+20260923800386,full:11,830,848,"TWD 26,393,994,968",,currency,,exact,new_only
+20260923800386,full:11,834,848,"26,393,994,968",plain,,exact,,old_only
+20260923800386,full:11,923,940,"TWD 7,399,970,156",,currency,,exact,new_only
+20260923800386,full:11,927,940,"7,399,970,156",plain,,exact,,old_only
+20260923800386,full:12,1032,1033,1,plain,,exact,,old_only
+20260923800386,full:12,1032,1037,1 TWD,,currency,,exact,new_only
+20261001800034,full:10,1032,1053,"VND 1,159,065,742,046",,currency,,exact,new_only
+20261001800034,full:10,1036,1053,"1,159,065,742,046",plain,,exact,,old_only
+20261014800442,full:16,1805,1822,"PHP 2,588,899,832",,currency,,exact,new_only
+20261014800442,full:16,1809,1822,"2,588,899,832",plain,,exact,,old_only
+20261014800442,full:16,1871,1880,PHP 24.39,,currency,,exact,new_only
+20261014800442,full:16,1875,1880,24.39,plain,,exact,,old_only
+20261014800442,full:6,830,847,"PHP 2,166,637,387",,currency,,exact,new_only
+20261014800442,full:6,834,847,"2,166,637,387",plain,,exact,,old_only
+20261014800442,full:6,913,928,"PHP 577,387,387",,currency,,exact,new_only
+20261014800442,full:6,917,928,"577,387,387",plain,,exact,,old_only
+20261014800442,full:7,1005,1022,"PHP 2,588,899,832",,currency,,exact,new_only
+20261014800442,full:7,1009,1022,"2,588,899,832",plain,,exact,,old_only
+20261014800442,full:7,1088,1103,"PHP 422,262,445",,currency,,exact,new_only
+20261014800442,full:7,1092,1103,"422,262,445",plain,,exact,,old_only
+20261020000004,full:37,7768,7772,2022,plain,year,exact,within_rounding,both
+20261020000004,full:37,7774,7778,2023,plain,year,scale_mismatch,within_rounding,both
+20261021800516,full:11,860,878,"TWD 22,388,171,961",,currency,,exact,new_only
+20261021800516,full:11,864,878,"22,388,171,961",plain,,exact,,old_only
+20261021800516,full:11,953,970,"TWD 5,637,790,186",,currency,,exact,new_only
+20261021800516,full:11,957,970,"5,637,790,186",plain,,exact,,old_only
+20261021800516,full:12,1074,1075,1,plain,,exact,,old_only
+20261021800516,full:12,1074,1079,1 TWD,,currency,,exact,new_only
+20261022800219,full:14,1430,1449,"SAR 5,253.9 million",,currency,,exact,new_only
+20261022800219,full:14,1434,1449,"5,253.9 million",plain,,exact,,old_only
+20261022800219,full:4,566,585,"SAR 5,251.7 million",,currency,,exact,new_only
+20261022800219,full:4,570,585,"5,251.7 million",plain,,exact,,old_only
+20261022800219,full:4,599,618,"SAR 5,253.9 million",,currency,,exact,new_only
+20261022800219,full:4,603,618,"5,253.9 million",plain,,exact,,old_only
+20261026000150,full:1,519,520,1,plain,plain,exact,within_rounding,both
+20261026000150,full:12,1209,1211,12,plain,plain,exact,within_rounding,both
+20261026000150,full:14,1482,1483,4,plain,plain,exact,within_rounding,both
+20261026000150,full:15,1599,1617,"₩5,257,339 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:16,1640,1658,"₩1,629,676 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:17,1756,1774,"₩3,066,097 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:18,1827,1841,"₩5,846 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:19,1941,1957,"₩555,720 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:20,1959,1960,2,plain,plain,exact,within_rounding,both
+20261026000150,full:21,2040,2041,3,plain,plain,exact,within_rounding,both
+20261026000150,full:21,2158,2174,"₩116,373 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:22,2176,2177,4,plain,plain,exact,within_rounding,both
+20261026000150,full:22,2299,2315,"₩154,165 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:23,2317,2318,5,plain,plain,exact,within_rounding,both
+20261026000150,full:24,2508,2509,5,plain,plain,exact,within_rounding,both
+20261026000150,full:24,2514,2530,"₩225,182 million",currency,currency,scale_mismatch,exact,both
+20261026000150,full:4,641,642,4,plain,plain,exact,within_rounding,both
+20261026000150,full:5,684,685,5,plain,plain,exact,within_rounding,both
+20261026000150,full:6,731,732,6,plain,plain,exact,within_rounding,both
+20261026000150,full:8,962,963,8,plain,plain,exact,within_rounding,both
+20261026000150,full:9,1009,1010,9,plain,plain,exact,within_rounding,both
+20261027800518,full:11,1340,1355,"NOK 968,511,813",,currency,,exact,new_only
+20261027800518,full:11,1344,1355,"968,511,813",plain,,exact,,old_only
+20261027800518,full:11,1385,1390,NOK 1,,currency,,exact,new_only
+20261027800518,full:11,1389,1390,1,plain,,exact,,old_only
+20261027800518,full:3,645,660,"NOK 973,149,813",,currency,,exact,new_only
+20261027800518,full:3,649,660,"973,149,813",plain,,exact,,old_only
+20261027800518,full:3,664,679,"NOK 968,511,813",,currency,,exact,new_only
+20261027800518,full:3,668,679,"968,511,813",plain,,exact,,old_only
+20261027800518,full:3,739,744,NOK 1,,currency,,exact,new_only
+20261027800518,full:3,743,744,1,plain,,exact,,old_only
+20261116802608,full:18,1608,1627,"KZT 403,200,000,209",,currency,,exact,new_only
+20261116802608,full:18,1612,1627,"403,200,000,209",plain,,exact,,old_only
+20261116802608,full:19,1735,1740,KZT 1,,currency,,exact,new_only
+20261116802608,full:19,1739,1740,1,plain,,exact,,old_only
+20261116802608,full:4,735,754,"KZT 591,428,571,360",,currency,,exact,new_only
+20261116802608,full:4,739,754,"591,428,571,360",plain,,exact,,old_only
+20261214000001,full:40,11169,11173,2023,plain,year,exact,within_rounding,both

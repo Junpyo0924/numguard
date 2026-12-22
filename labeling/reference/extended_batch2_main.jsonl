@@ -1,0 +1,10 @@
+{"item_id": "batch2_main:20261027800404:open_weight:qwen3:14b|P0-v1|0:en9", "label": "period_attribution_error", "why": "318,690m won is the nine-month figure, given without saying so next to quarterly ones, and it is the subsidiary's"}
+{"item_id": "batch2_main:20261027800404:open_weight:qwen3:14b|P0-v1|0:en11", "label": "entity_attribution_error", "why": "figure of subsidiary JB우리캐피탈, given to JB Financial Holding"}
+{"item_id": "batch2_main:20261027800404:open_weight:qwen3:14b|P0-v1|0:en14", "label": "entity_attribution_error", "why": "figure of subsidiary JB우리캐피탈, given to JB Financial Holding"}
+{"item_id": "batch2_main:20261027800404:open_weight:qwen3:14b|P0-v1|0:en16", "label": "entity_attribution_error", "why": "figure of subsidiary JB우리캐피탈, given to JB Financial Holding"}
+{"item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en56", "label": "correct", "why": "a deduction of 10.6bn, named as a deduction, has no wrong sign"}
+{"item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en68", "label": "correct", "why": "a deduction, named as a deduction, has no wrong sign"}
+{"item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en75", "label": "correct", "why": "a deduction, named as a deduction, has no wrong sign"}
+{"item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en78", "label": "correct", "why": "a deduction, named as a deduction, has no wrong sign"}
+{"item_id": "batch2_main:20261214800337:frontier_b:gpt-6.2-sol|P0-v1|0:en6", "label": "correct", "why": "filing prints '12년 31일', a typo for 12월 31일 (fiscal year end)"}
+{"item_id": "batch2_main:20261103000268:low_cost:gemini-3.5-flash-lite|P0-v1|0:en0", "label": "value_error", "why": "299,999,964,100 won = 300.00bn at two decimals; 299.99 is cut off, wrong under the rounding rule"}

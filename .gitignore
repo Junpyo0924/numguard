@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+# data (never publish full filing texts or summaries)
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.duckdb
+*.duckdb.wal
+artifacts/cache/
+artifacts/llm_calls.jsonl
+artifacts/generations/
+artifacts/models/*.lgb
+mlruns/
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.hypothesis/
+.DS_Store
+artifacts/judges/

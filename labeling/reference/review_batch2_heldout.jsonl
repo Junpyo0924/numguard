@@ -1,0 +1,32 @@
+{"item_id": "batch2_heldout:20260914800401:frontier_a:claude-opus-5-5|P2-v2|0:en13", "label": "correct", "why": "cumulative period 2026-01-01 to 08-31"}
+{"item_id": "batch2_heldout:20260922800320:frontier_a:claude-opus-5-5|P0-v1|0:en8", "label": "correct", "why": "revenue basis is FY2025 consolidated"}
+{"item_id": "batch2_heldout:20261006800617:frontier_a:claude-opus-5-5|P0-v1|0:en22", "label": "correct", "why": "summary repeats 15조 1,964억 as in the filing; the span detector cut the figure at 15, which failed the check"}
+{"item_id": "batch2_heldout:20261013800171:frontier_a:claude-opus-5-5|P2-v2|0:en29", "label": "correct", "why": "figures are the 전연도 column = 2024 (15,541,478 total assets)"}
+{"item_id": "batch2_heldout:20261013800171:frontier_a:claude-opus-5-5|P2-v2|0:en11", "label": "correct", "why": "1.15% of equity stated"}
+{"item_id": "batch2_heldout:20261019800610:frontier_a:claude-opus-5-5|P1-v2|0:en2", "label": "correct", "why": "USD 267,325,000 = 267.3m"}
+{"item_id": "batch2_heldout:20261023000244:low_cost:gemini-3.5-flash-lite|P1-v2|0:en17", "label": "correct", "why": "digits are 19540.805bn = 19,540,805m won; only the comma is misplaced and the subtotal agrees; the span detector cut the figure"}
+{"item_id": "batch2_heldout:20261023800648:low_cost:gemini-3.5-flash-lite|P3-v1|0:en17", "label": "entity_attribution_error", "why": "1,359,841m won is right but it is the result of subsidiary Woori Bank (header, note); the summary gives it to Woori Financial Group. The reviewer first read it as correct and corrected it before any evaluation, after reading the list of spans on which the three models disagree"}
+{"item_id": "batch2_heldout:20261026800206:low_cost:gemini-3.5-flash-lite|P3-v1|0:en26", "label": "correct", "why": "current period is Q3 2026"}
+{"item_id": "batch2_heldout:20261026800206:low_cost:gemini-3.5-flash-lite|P3-v1|0:en2", "label": "correct", "why": "3,100,226m won"}
+{"item_id": "batch2_heldout:20261026800206:low_cost:gemini-3.5-flash-lite|P3-v1|0:en31", "label": "correct", "why": "current period is Q3 2026"}
+{"item_id": "batch2_heldout:20261028800431:low_cost:gemini-3.5-flash-lite|P3-v1|0:en0", "label": "correct", "why": "2.4억 = 240m won"}
+{"item_id": "batch2_heldout:20261029800350:frontier_a:claude-opus-5-5|P0-v1|0:en72", "label": "correct", "why": "1,124,363m won = 1.12tn, Q2 2026, owners of the parent"}
+{"item_id": "batch2_heldout:20261105000555:frontier_a:claude-opus-5-5|P2-v2|0:en55", "label": "correct", "why": "-0.09 (%) in the table; the summary drops the % sign next to 1.32 likewise"}
+{"item_id": "batch2_heldout:20261105000555:frontier_a:claude-opus-5-5|P3-v1|0:en48", "label": "correct", "why": "-0.36 (%) in the table"}
+{"item_id": "batch2_heldout:20261105800303:frontier_a:claude-opus-5-5|P3-v1|0:en64", "label": "correct", "why": "loss of 6,000 (100m won) is the Q3 2026 column"}
+{"item_id": "batch2_heldout:20261105800303:frontier_a:claude-opus-5-5|P3-v1|0:en26", "label": "correct", "why": "cumulative period matches"}
+{"item_id": "batch2_heldout:20261106800959:frontier_a:claude-opus-5-5|P2-v2|0:en6", "label": "correct", "why": "3 outside directors attended"}
+{"item_id": "batch2_heldout:20261110800492:low_cost:gemini-3.5-flash-lite|P1-v2|0:en27", "label": "correct", "why": "prior-year quarter is Q3 2025"}
+{"item_id": "batch2_heldout:20261111800585:frontier_a:claude-opus-5-5|P0-v1|0:en4", "label": "correct", "why": "273,040m won before correction"}
+{"item_id": "batch2_heldout:20261112800178:frontier_a:claude-opus-5-5|P3-v1|0:en61", "label": "correct", "why": "cumulative 3,365,723 vs 1,313,489 = +156.2%"}
+{"item_id": "batch2_heldout:20261112801045:low_cost:gemini-3.5-flash-lite|P3-v1|0:en34", "label": "correct", "why": "-394,067m won, owners of the parent, shown as a loss"}
+{"item_id": "batch2_heldout:20261112801045:frontier_a:claude-opus-5-5|P2-v2|0:en43", "label": "correct", "why": "-520,562m won pre-tax, shown as a loss"}
+{"item_id": "batch2_heldout:20261124800666:frontier_a:claude-opus-5-5|P2-v2|0:en20", "label": "correct", "why": "688,364 vs 978,287 = -29.64%"}
+{"item_id": "batch2_heldout:20261124800666:low_cost:gemini-3.5-flash-lite|P0-v1|0:en23", "label": "correct", "why": "5,288 vs 4,282 = +23.49%"}
+{"item_id": "batch2_heldout:20261124800666:low_cost:gemini-3.5-flash-lite|P0-v1|0:en10", "label": "correct", "why": "978,287m won, September 2026"}
+{"item_id": "batch2_heldout:20261125800299:low_cost:gemini-3.5-flash-lite|P0-v1|0:en4", "label": "correct", "why": "88,000 won per share"}
+{"item_id": "batch2_heldout:20261125800299:frontier_a:claude-opus-5-5|P0-v1|0:en13", "label": "correct", "why": "16,434,638 target shares"}
+{"item_id": "batch2_heldout:20261125800299:low_cost:gemini-3.5-flash-lite|P0-v1|0:en7", "label": "correct", "why": "16,434,638 target shares"}
+{"item_id": "batch2_heldout:20261125800299:frontier_a:claude-opus-5-5|P0-v1|0:en20", "label": "correct", "why": "46,701,161 shares before the purchase"}
+{"item_id": "batch2_heldout:20261209800298:low_cost:gemini-3.5-flash-lite|P3-v1|0:en1", "label": "currency_or_unit_error", "why": "amount is in won; summary prints the colon sign ₡"}
+{"item_id": "batch2_heldout:20261214000003:low_cost:gemini-3.5-flash-lite|P2-v2|0:en17", "label": "correct", "why": "stock purchase agreement dated 2026-12-11"}

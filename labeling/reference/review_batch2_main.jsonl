@@ -1,0 +1,30 @@
+{"item_id": "batch2_main:20260910800130:frontier_b:gpt-6.2-sol|P0-v1|0:en78", "label": "correct", "why": "sales deduction for Vietnam -412 (100m won) = 41.2bn; net 395.8-41.2=354.6"}
+{"item_id": "batch2_main:20260910800627:low_cost:gemini-3.5-flash-lite|P0-v1|0:en16", "label": "correct", "why": "6,135,841,926,552 won = 6.14tn"}
+{"item_id": "batch2_main:20260915800149:low_cost:gemini-3.5-flash-lite|P0-v1|0:en13", "label": "correct", "why": "contract start date matches"}
+{"item_id": "batch2_main:20261006800130:low_cost:gemini-3.5-flash-lite|P0-v1|0:en9", "label": "correct", "why": "stated base rate 1,358.50 matches"}
+{"item_id": "batch2_main:20261008800004:open_weight:qwen3:14b|P0-v1|0:en8", "label": "scale_error", "why": "195.00 trillion won in the table (unit 조원), summary says bn"}
+{"item_id": "batch2_main:20261014000434:frontier_b:gpt-6.2-sol|P0-v1|0:en0", "label": "correct", "why": "digit is part of the company name S-1; matches s1.co.kr"}
+{"item_id": "batch2_main:20261027000277:frontier_a:claude-opus-5-5|P0-v1|0:en19", "label": "correct", "why": "exchange ratio 100 (%)"}
+{"item_id": "batch2_main:20261027000277:frontier_a:claude-opus-5-5|P0-v1|0:en0", "label": "correct", "why": "588,667,443,000 won = 588.7bn"}
+{"item_id": "batch2_main:20261027000277:frontier_a:claude-opus-5-5|P0-v1|0:en48", "label": "correct", "why": "10 consecutive trading days in the call clause"}
+{"item_id": "batch2_main:20261027800404:open_weight:qwen3:14b|P0-v1|0:en11", "label": "entity_attribution_error", "why": "figures are those of subsidiary JB우리캐피탈 (header and note), summary gives them to JB Financial Holding"}
+{"item_id": "batch2_main:20261028800211:open_weight:qwen3:14b|P0-v1|0:en7", "label": "correct", "why": "previous period is 2026-04-01 to 06-30 = Q2 2026"}
+{"item_id": "batch2_main:20261029800346:frontier_b:gpt-6.2-sol|P0-v1|0:en56", "label": "correct", "why": "272,582m won = 272.6bn, owners of the parent"}
+{"item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en24", "label": "correct", "why": "prior-year cumulative period start matches"}
+{"item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en71", "label": "correct", "why": "142,083 vs 106,102 = +33.9%, stated in the table"}
+{"item_id": "batch2_main:20261104800392:frontier_a:claude-opus-5-5|P0-v1|0:en51", "label": "correct", "why": "54,197m won = 54.2bn"}
+{"item_id": "batch2_main:20261104800476:open_weight:qwen3:14b|P0-v1|0:en2", "label": "scale_error", "why": "6,086,097m won = 6.09tn, summary says 608.6bn"}
+{"item_id": "batch2_main:20261104800602:low_cost:gemini-3.5-flash-lite|P0-v1|0:en11", "label": "correct", "why": "11/3 K-OTC price clause matches"}
+{"item_id": "batch2_main:20261106800605:open_weight:qwen3:14b|P0-v1|0:en7", "label": "scale_error", "why": "1,962 (100m won) = 196.2bn, summary says 1,962bn"}
+{"item_id": "batch2_main:20261111800559:frontier_a:claude-opus-5-5|P0-v1|0:en17", "label": "correct", "why": "before-correction value 2,349,191m won = 2.35tn"}
+{"item_id": "batch2_main:20261111800588:low_cost:gemini-3.5-flash-lite|P0-v1|0:en55", "label": "correct", "why": "China ownership 95.2% stated"}
+{"item_id": "batch2_main:20261112800507:frontier_a:claude-opus-5-5|P0-v1|0:en52", "label": "correct", "why": "row is the cumulative (누계) operating profit; label is right"}
+{"item_id": "batch2_main:20261118800338:open_weight:qwen3:14b|P0-v1|0:en9", "label": "correct", "why": "1,200 JPY per common share"}
+{"item_id": "batch2_main:20261119800519:low_cost:gemini-3.5-flash-lite|P0-v1|0:en11", "label": "correct", "why": "cancellation date matches"}
+{"item_id": "batch2_main:20261130800662:open_weight:qwen3:14b|P0-v1|0:en6", "label": "correct", "why": "other share class shown as '-', i.e. none"}
+{"item_id": "batch2_main:20261130800662:open_weight:qwen3:14b|P0-v1|0:en7", "label": "correct", "why": "443,000,510 shares issued"}
+{"item_id": "batch2_main:20261202800363:frontier_a:claude-opus-5-5|P0-v1|0:en53", "label": "correct", "why": "row is under the cumulative section (당기누적실적)"}
+{"item_id": "batch2_main:20261202800363:low_cost:gemini-3.5-flash-lite|P0-v1|0:en3", "label": "correct", "why": "75,533 vs 81,886 = -7.8%"}
+{"item_id": "batch2_main:20261207000015:frontier_a:claude-opus-5-5|P0-v1|0:en16", "label": "correct", "why": "limit is based on 2025-12 year-end separate statements"}
+{"item_id": "batch2_main:20261214800962:low_cost:gemini-3.5-flash-lite|P0-v1|0:en3", "label": "value_error", "why": "448,008,900,000 won = 448.01bn at two decimals; 448.00 is cut off, wrong under the rounding rule"}
+{"item_id": "batch2_main:20261214800962:frontier_b:gpt-6.2-sol|P0-v1|0:en33", "label": "correct", "why": "date is in the list of related filings"}

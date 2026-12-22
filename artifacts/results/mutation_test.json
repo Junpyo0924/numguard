@@ -1,0 +1,99 @@
+{
+  "engine_version": "0.3.5",
+  "n_filings": 526,
+  "heldout_excluded": true,
+  "seed": 99,
+  "context_backend": "lexical",
+  "by_kind": {
+    "decimal_shift": {
+      "n": 495,
+      "aligner_span_recall": 0.9576,
+      "aligner_filing_recall": 0.9576,
+      "legacy_filing_recall": 0.6263,
+      "aligner_status": {
+        "scale_mismatch": 355,
+        "unsupported": 118,
+        "exact": 18,
+        "within_rounding": 3,
+        "sign_mismatch": 1
+      }
+    },
+    "digit_transposition": {
+      "n": 445,
+      "aligner_span_recall": 0.9371,
+      "aligner_filing_recall": 0.9371,
+      "legacy_filing_recall": 0.8112,
+      "aligner_status": {
+        "unsupported": 375,
+        "scale_mismatch": 38,
+        "exact": 24,
+        "within_rounding": 4,
+        "sign_mismatch": 3,
+        "type_mismatch": 1
+      }
+    },
+    "pct_to_pp": {
+      "n": 388,
+      "aligner_span_recall": 0.8866,
+      "aligner_filing_recall": 0.8866,
+      "legacy_filing_recall": 0.0,
+      "aligner_status": {
+        "type_mismatch": 331,
+        "exact": 43,
+        "scale_mismatch": 13,
+        "within_rounding": 1
+      }
+    },
+    "scale_x1e-4": {
+      "n": 421,
+      "aligner_span_recall": 0.9667,
+      "aligner_filing_recall": 0.9667,
+      "legacy_filing_recall": 0.6508,
+      "aligner_status": {
+        "scale_mismatch": 393,
+        "within_rounding": 13,
+        "unsupported": 9,
+        "sign_mismatch": 5,
+        "exact": 1
+      }
+    },
+    "scale_x1e4": {
+      "n": 423,
+      "aligner_span_recall": 0.9953,
+      "aligner_filing_recall": 0.9953,
+      "legacy_filing_recall": 0.2175,
+      "aligner_status": {
+        "scale_mismatch": 376,
+        "unsupported": 45,
+        "within_rounding": 2
+      }
+    },
+    "sign_flip": {
+      "n": 488,
+      "aligner_span_recall": 0.9713,
+      "aligner_filing_recall": 0.9713,
+      "legacy_filing_recall": 0.0,
+      "aligner_status": {
+        "sign_mismatch": 474,
+        "exact": 14
+      }
+    },
+    "wrong_year": {
+      "n": 526,
+      "aligner_span_recall": 0.8745,
+      "aligner_filing_recall": 0.8745,
+      "legacy_filing_recall": 0.6673,
+      "aligner_status": {
+        "unsupported": 460,
+        "exact": 56,
+        "within_rounding": 10
+      }
+    }
+  },
+  "overall": {
+    "n": 3186,
+    "aligner_span_recall": 0.9407,
+    "aligner_filing_recall": 0.9407,
+    "legacy_filing_recall": 0.4357
+  }
+}

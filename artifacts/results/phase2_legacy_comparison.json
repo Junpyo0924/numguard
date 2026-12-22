@@ -1,0 +1,33 @@
+{
+  "n_filings": 689,
+  "legacy_flagged_filings": 0,
+  "aligner_flagged_filings": 53,
+  "both": 0,
+  "aligner_only": 53,
+  "legacy_only": 0,
+  "aligner_flagged_spans_by_status": {
+    "scale_mismatch": 54,
+    "unsupported": 46,
+    "sign_mismatch": 9
+  },
+  "aligner_flagged_spans_by_qtype": {
+    "currency": 68,
+    "date": 18,
+    "percent": 7,
+    "plain": 7,
+    "period": 5,
+    "year": 4
+  },
+  "legacy_checks_cover_qtypes": [
+    "currency (₩ only)",
+    "percent",
+    "date (ISO)",
+    "integers ≥ 10,000 with commas"
+  ],
+  "crosstab": {
+    "legacy=False": {
+      "aligner=False": 636,
+      "aligner=True": 53
+    }
+  }
+}

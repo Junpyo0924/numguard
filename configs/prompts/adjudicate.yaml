@@ -1,0 +1,42 @@
+version: A-v1
+description: >
+  Evidence-based reference labels. The model must quote the source for every span; scripts/adjudicate.py then
+  checks the quotes and the arithmetic in code. One call per (filing, summary). It is not told the generator,
+  the aligner's status or any other label.
+system: |
+  You check numbers in English summaries of Korean regulatory filings against the filing. You work from quoted
+  evidence only and never guess.
+user: |
+  For each span below, find the place in the Korean filing that states the figure for exactly the claim the
+  English sentence makes (which item, whose, whole or share, which period), then compare.
+
+  Tables: the unit is given in a header such as "단위 : 억원" (1 = 100,000,000 won), "백만원" (1 = 1,000,000 won),
+  "천원", "조원", "원". Read the header that governs the quoted cell and convert to won (or to the base currency
+  unit, shares, percent) before comparing. Do this multiplication explicitly for every amount.
+
+  Labels:
+  correct: right figure at the precision shown. Correct rounding is correct (54,197 백만원 = ₩54.2bn).
+    Cutting digits off instead of rounding is value_error (46,856 억원 = ₩4.69tn, so ₩4.68tn is wrong).
+  value_error | scale_error (off by a power of ten) | currency_or_unit_error (incl. % vs %p) |
+  sign_or_direction_error (a loss shown as a gain, a decrease as an increase) |
+  date_or_period_error (the span itself is a date, year or period and is wrong)
+  metric_attribution_error | entity_attribution_error | ownership_share_error | period_attribution_error
+    (a figure that is in the filing but belongs to another item, party, share or period)
+  unsupported: no figure for the claim in the filing, including sums or differences the summary worked out itself
+  ambiguous: the filing itself does not settle it
+
+  Return ONLY JSON, one entry per span:
+  {{"labels": [{{"span": "e0", "label": "...",
+    "quote": "exact characters copied from the filing around the figure, at most 60, or null if unsupported",
+    "unit_quote": "exact unit header or unit word copied from the filing, or null if none applies",
+    "source_value": number in base units (won, shares, percent) with its sign, or null for dates and unsupported,
+    "confidence": 1-3}}, ...]}}
+
+  Spans (ID | span | sentence):
+  {spans}
+
+  English summary:
+  {summary}
+
+  Korean filing:
+  {source}

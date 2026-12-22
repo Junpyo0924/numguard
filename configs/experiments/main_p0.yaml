@@ -1,0 +1,8 @@
+name: main_p0
+description: Main error corpus — four generators × P0 on the stratified ~300-filing sample.
+filings: main
+roles: [frontier_a, frontier_b, low_cost, open_weight]
+patterns: [P0]
+samples: 1
+temperature: 0.0
+max_tokens: 6000

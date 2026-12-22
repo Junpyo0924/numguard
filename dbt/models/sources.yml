@@ -1,0 +1,21 @@
+version: 2
+sources:
+  - name: raw
+    description: Read-only Parquet copies of Seoul Tape files (scripts/ingest.py)
+    meta:
+      external_location: "{{ var('data_root') }}/raw/{name}.parquet"
+    tables:
+      - name: filings
+      - name: texts
+      - name: summaries
+      - name: verifier
+      - name: rejected
+  - name: engine
+    description: Outputs of the numguard parser/aligner (scripts/build_spans.py)
+    meta:
+      external_location: "{{ var('data_root') }}/interim/{name}.parquet"
+    tables:
+      - name: spans_ko
+      - name: spans_en
+      - name: generations
+      - name: text_stats

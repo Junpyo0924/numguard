@@ -1,0 +1,2270 @@
+{
+  "batch": "batch2_heldout",
+  "reference": "evidence-checked reference labels (LLM), not human labels",
+  "review": {
+    "check": {
+      "reviewed": 2,
+      "label_changed": 0,
+      "error_status_changed": 0
+    },
+    "judges": {
+      "reviewed": 0,
+      "label_changed": 0,
+      "error_status_changed": 0
+    },
+    "audit": {
+      "reviewed": 30,
+      "label_changed": 1,
+      "error_status_changed": 1
+    },
+    "extended": {
+      "reviewed": 13,
+      "error_status_changed": 8
+    }
+  },
+  "development_data": false,
+  "n_items": 391,
+  "n_filings": 57,
+  "n_errors": 40,
+  "n_ambiguous": 0,
+  "labels": {
+    "correct": 351,
+    "unsupported": 9,
+    "date_or_period_error": 7,
+    "scale_error": 7,
+    "metric_attribution_error": 7,
+    "currency_or_unit_error": 4,
+    "period_attribution_error": 4,
+    "value_error": 1,
+    "entity_attribution_error": 1
+  },
+  "primary": {
+    "aligner": {
+      "precision": {
+        "estimate": 0.31781876687927363,
+        "lo": 0.1488704707479873,
+        "hi": 0.5295847577986467
+      },
+      "recall": {
+        "estimate": 0.2027779378106456,
+        "lo": 0.07620191634223343,
+        "hi": 0.525152943533996
+      },
+      "miss_rate": {
+        "estimate": 0.014812029606932777,
+        "lo": 0.0041732162356772524,
+        "hi": 0.03148211784290235
+      },
+      "flagged_exact": {
+        "x": 34,
+        "n": 116,
+        "estimate": 0.29310344827586204,
+        "lo": 0.2122679089768297,
+        "hi": 0.3848144973255341
+      },
+      "unflagged_exact": {
+        "x": 6,
+        "n": 275,
+        "estimate": 0.02181818181818182,
+        "lo": 0.008047994583139302,
+        "hi": 0.04688164328936857
+      },
+      "sample_recall": {
+        "x": 34,
+        "n": 40,
+        "estimate": 0.85,
+        "lo": 0.7016473331604235,
+        "hi": 0.9428977418454741
+      }
+    },
+    "aligner_trimmed_p95": {
+      "precision": {
+        "estimate": 0.31781876687927363,
+        "lo": 0.1488704707479873,
+        "hi": 0.5295847577986467
+      },
+      "recall": {
+        "estimate": 0.2027779378106456,
+        "lo": 0.07620191634223343,
+        "hi": 0.525152943533996
+      },
+      "miss_rate": {
+        "estimate": 0.014812029606932777,
+        "lo": 0.0041732162356772524,
+        "hi": 0.03148211784290235
+      },
+      "flagged_exact": {
+        "x": 34,
+        "n": 116,
+        "estimate": 0.29310344827586204,
+        "lo": 0.2122679089768297,
+        "hi": 0.3848144973255341
+      },
+      "unflagged_exact": {
+        "x": 6,
+        "n": 275,
+        "estimate": 0.02181818181818182,
+        "lo": 0.008047994583139302,
+        "hi": 0.04688164328936857
+      },
+      "sample_recall": {
+        "x": 34,
+        "n": 40,
+        "estimate": 0.85,
+        "lo": 0.7016473331604235,
+        "hi": 0.9428977418454741
+      }
+    },
+    "aligner_ambiguous_as_error": {
+      "precision": {
+        "estimate": 0.31781876687927363,
+        "lo": 0.1488704707479873,
+        "hi": 0.5295847577986467
+      },
+      "recall": {
+        "estimate": 0.2027779378106456,
+        "lo": 0.07620191634223343,
+        "hi": 0.525152943533996
+      },
+      "miss_rate": {
+        "estimate": 0.014812029606932777,
+        "lo": 0.0041732162356772524,
+        "hi": 0.03148211784290235
+      },
+      "flagged_exact": {
+        "x": 34,
+        "n": 116,
+        "estimate": 0.29310344827586204,
+        "lo": 0.2122679089768297,
+        "hi": 0.3848144973255341
+      },
+      "unflagged_exact": {
+        "x": 6,
+        "n": 275,
+        "estimate": 0.02181818181818182,
+        "lo": 0.008047994583139302,
+        "hi": 0.04688164328936857
+      },
+      "sample_recall": {
+        "x": 34,
+        "n": 40,
+        "estimate": 0.85,
+        "lo": 0.7016473331604235,
+        "hi": 0.9428977418454741
+      }
+    },
+    "error_rates": {
+      "frontier_a:claude-opus-5-5|P0-v1": {
+        "n_gold": 53,
+        "n_err": 3,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.002462649811196847,
+          "lo": 0.0,
+          "hi": 0.012218591823079659
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.002462649811196847,
+            "lo": 0.0,
+            "hi": 0.012218591823079659
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.0920245398773006,
+          "lo": 0.0,
+          "hi": 0.4565855386158173
+        },
+        "flagged_exact": {
+          "x": 3,
+          "n": 18,
+          "estimate": 0.16666666666666666,
+          "lo": 0.035785083121574676,
+          "hi": 0.41417749139477406
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 35,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.10003243557210503
+        }
+      },
+      "frontier_a:claude-opus-5-5|P1-v2": {
+        "n_gold": 50,
+        "n_err": 2,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.0010712096279805118,
+          "lo": 0.0,
+          "hi": 0.005257490340153291
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0010712096279805118,
+            "lo": 0.0,
+            "hi": 0.005257490340153291
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.042433537832310846,
+          "lo": 0.0,
+          "hi": 0.20826354564464591
+        },
+        "flagged_exact": {
+          "x": 2,
+          "n": 15,
+          "estimate": 0.13333333333333333,
+          "lo": 0.016575913440083623,
+          "hi": 0.40460269660337206
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 35,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.10003243557210503
+        }
+      },
+      "frontier_a:claude-opus-5-5|P2-v2": {
+        "n_gold": 47,
+        "n_err": 0,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "flagged_exact": {
+          "x": 0,
+          "n": 12,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.2646484693970512
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 35,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.10003243557210503
+        }
+      },
+      "frontier_a:claude-opus-5-5|P3-v1": {
+        "n_gold": 54,
+        "n_err": 4,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.0029636415071464177,
+          "lo": 0.0,
+          "hi": 0.016123956386223593
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0029636415071464177,
+            "lo": 0.0,
+            "hi": 0.016123956386223593
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.11247443762781188,
+          "lo": 0.0,
+          "hi": 0.6119272261853457
+        },
+        "flagged_exact": {
+          "x": 4,
+          "n": 19,
+          "estimate": 0.21052631578947367,
+          "lo": 0.060524537709289755,
+          "hi": 0.45565308189150555
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 35,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.10003243557210503
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite|P0-v1": {
+        "n_gold": 45,
+        "n_err": 7,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.011600840017205172,
+          "lo": 0.0013925918366479145,
+          "hi": 0.0473630929425376
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.009943577157604432,
+            "lo": 0.0009102551493823319,
+            "hi": 0.043416168530659466
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0016572628596007387,
+            "lo": 0.0,
+            "hi": 0.008235276493030555
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.23440695296523523,
+          "lo": 0.028138756216684834,
+          "hi": 0.9570202057095674
+        },
+        "flagged_exact": {
+          "x": 7,
+          "n": 10,
+          "estimate": 0.7,
+          "lo": 0.3475471499400027,
+          "hi": 0.9332604888222655
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 35,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.10003243557210503
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite|P1-v2": {
+        "n_gold": 45,
+        "n_err": 6,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.033525201726154676,
+          "lo": 0.0,
+          "hi": 0.10229134120961883
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.005181107461719942,
+            "lo": 0.0,
+            "hi": 0.025277318124615093
+          },
+          "semantic": {
+            "estimate": 0.028344094264434735,
+            "lo": 0.0,
+            "hi": 0.08924601039873692
+          },
+          "unsupported": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.8892199824715162,
+          "lo": 0.0,
+          "hi": 2.7131680035930437
+        },
+        "flagged_exact": {
+          "x": 5,
+          "n": 10,
+          "estimate": 0.5,
+          "lo": 0.18708602844739855,
+          "hi": 0.8129139715526015
+        },
+        "unflagged_exact": {
+          "x": 1,
+          "n": 35,
+          "estimate": 0.02857142857142857,
+          "lo": 0.0007231043763380947,
+          "hi": 0.14917207965643164
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite|P2-v2": {
+        "n_gold": 48,
+        "n_err": 12,
+        "few_errors": false,
+        "error_rate": {
+          "estimate": 0.13077855807608754,
+          "lo": 0.027932605573759258,
+          "hi": 0.29496896850405785
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.061536906987318764,
+            "lo": 0.0,
+            "hi": 0.2534699770741699
+          },
+          "semantic": {
+            "estimate": 0.06924165108876877,
+            "lo": 0.007086661295482011,
+            "hi": 0.13576598597052672
+          },
+          "unsupported": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 2.117382413087935,
+          "lo": 0.4522454495880711,
+          "hi": 4.775722530552815
+        },
+        "flagged_exact": {
+          "x": 8,
+          "n": 16,
+          "estimate": 0.5,
+          "lo": 0.24651011149057533,
+          "hi": 0.7534898885094247
+        },
+        "unflagged_exact": {
+          "x": 4,
+          "n": 32,
+          "estimate": 0.125,
+          "lo": 0.03513065310331141,
+          "hi": 0.2899484201907557
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite|P3-v1": {
+        "n_gold": 49,
+        "n_err": 6,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.035076023219494955,
+          "lo": 0.0,
+          "hi": 0.1021948031130413
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.004228423254854585,
+            "lo": 0.0,
+            "hi": 0.022031045007214586
+          },
+          "semantic": {
+            "estimate": 0.029790494150926723,
+            "lo": 0.0,
+            "hi": 0.0924268915629607
+          },
+          "unsupported": {
+            "estimate": 0.0010571058137136462,
+            "lo": 0.0,
+            "hi": 0.005632642876692271
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.6955156295647096,
+          "lo": 0.0,
+          "hi": 2.0264008374217255
+        },
+        "flagged_exact": {
+          "x": 5,
+          "n": 16,
+          "estimate": 0.3125,
+          "lo": 0.11016995471711757,
+          "hi": 0.5866206364513586
+        },
+        "unflagged_exact": {
+          "x": 1,
+          "n": 33,
+          "estimate": 0.030303030303030304,
+          "lo": 0.0007669120750481087,
+          "hi": 0.15759397227249683
+        }
+      }
+    },
+    "prompt_differences": {
+      "frontier_a:claude-opus-5-5": {
+        "P1-P0": {
+          "estimate": -0.0013914401832163352,
+          "lo": -0.011856419899336489,
+          "hi": 0.0035637639406506712
+        },
+        "P2-P0": {
+          "estimate": -0.002462649811196847,
+          "lo": -0.01221809300874139,
+          "hi": 0.0
+        },
+        "P3-P0": {
+          "estimate": 0.0005009916959495707,
+          "lo": -0.008582307285951591,
+          "hi": 0.012182492002249693
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite": {
+        "P1-P0": {
+          "estimate": 0.02192436170894951,
+          "lo": -0.028537929481372248,
+          "hi": 0.09881060685124672
+        },
+        "P2-P0": {
+          "estimate": 0.11917771805888235,
+          "lo": 0.0008345462886231054,
+          "hi": 0.286316382552213
+        },
+        "P3-P0": {
+          "estimate": 0.023475183202289782,
+          "lo": -0.03537325578973509,
+          "hi": 0.0921818965792412
+        }
+      }
+    }
+  },
+  "by_generator": {
+    "frontier_a:claude-opus-5-5": {
+      "n_gold": 204,
+      "n_err": 9,
+      "few_errors": true,
+      "error_rate": {
+        "estimate": 0.0017019921059985184,
+        "lo": 0.0001275413894034232,
+        "hi": 0.00572871503895364
+      },
+      "error_rate_by_axis": {
+        "numerical": {
+          "estimate": 0.0002924748339500559,
+          "lo": 0.0,
+          "hi": 0.0008391403525821889
+        },
+        "semantic": {
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "unsupported": {
+          "estimate": 0.0014095172720484622,
+          "lo": 0.0,
+          "hi": 0.005306487495161642
+        }
+      },
+      "errors_per_summary": {
+        "estimate": 0.06173312883435584,
+        "lo": 0.0046260667108882145,
+        "hi": 0.2077868060072805
+      },
+      "flagged_exact": {
+        "x": 9,
+        "n": 64,
+        "estimate": 0.140625,
+        "lo": 0.06637407166842632,
+        "hi": 0.2502368356240119
+      },
+      "unflagged_exact": {
+        "x": 0,
+        "n": 140,
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 0.026005029351292668
+      }
+    },
+    "low_cost:gemini-3.5-flash-lite": {
+      "n_gold": 187,
+      "n_err": 31,
+      "few_errors": false,
+      "error_rate": {
+        "estimate": 0.04757166831332134,
+        "lo": 0.018234776146865122,
+        "hi": 0.08893128071626953
+      },
+      "error_rate_by_axis": {
+        "numerical": {
+          "estimate": 0.017142213594618625,
+          "lo": 0.0017011062420452863,
+          "hi": 0.04984770614320646
+        },
+        "semantic": {
+          "estimate": 0.029771469514411335,
+          "lo": 0.007603282130741852,
+          "hi": 0.05868632331348802
+        },
+        "unsupported": {
+          "estimate": 0.0006579852042913874,
+          "lo": 0.0,
+          "hi": 0.0022199331976240143
+        }
+      },
+      "errors_per_summary": {
+        "estimate": 0.9841312445223488,
+        "lo": 0.3772290016151403,
+        "hi": 1.8397515805381317
+      },
+      "flagged_exact": {
+        "x": 25,
+        "n": 52,
+        "estimate": 0.4807692307692308,
+        "lo": 0.34011915112056673,
+        "hi": 0.6236865105630132
+      },
+      "unflagged_exact": {
+        "x": 6,
+        "n": 135,
+        "estimate": 0.044444444444444446,
+        "lo": 0.0164825365151952,
+        "hi": 0.09422587837565632
+      }
+    }
+  },
+  "recall_by_axis": {
+    "numerical": {
+      "n_err": 19,
+      "aligner": {
+        "estimate": 0.31802911534154527,
+        "lo": 0.07783525249345714,
+        "hi": 1.0,
+        "sample": "17/19"
+      },
+      "judge_1": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "19/19"
+      },
+      "judge_2": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "19/19"
+      }
+    },
+    "semantic": {
+      "n_err": 12,
+      "aligner": {
+        "estimate": 0.050635613319419404,
+        "lo": 0.009016237673937371,
+        "hi": 0.18337198316585074,
+        "sample": "8/12"
+      },
+      "judge_1": {
+        "estimate": 0.7538925386585713,
+        "lo": 0.26008148130077335,
+        "hi": 1.0,
+        "sample": "10/12"
+      },
+      "judge_2": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "12/12"
+      }
+    },
+    "unsupported": {
+      "n_err": 9,
+      "aligner": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "9/9"
+      },
+      "judge_1": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "9/9"
+      },
+      "judge_2": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "sample": "9/9"
+      }
+    }
+  },
+  "judges_descriptive": {
+    "judge_1": {
+      "precision": {
+        "estimate": 0.9959007726718179,
+        "lo": 0.9800046805545621,
+        "hi": 1.0
+      },
+      "recall": {
+        "estimate": 0.8550713251943526,
+        "lo": 0.5474471719809985,
+        "hi": 1.0
+      },
+      "miss_rate": {
+        "estimate": 0.002703789921043732,
+        "lo": 0.0,
+        "hi": 0.009097314788365878
+      },
+      "flagged_exact": {
+        "x": 38,
+        "n": 39,
+        "estimate": 0.9743589743589743,
+        "lo": 0.865236078440502,
+        "hi": 0.999351036104518
+      },
+      "unflagged_exact": {
+        "x": 2,
+        "n": 352,
+        "estimate": 0.005681818181818182,
+        "lo": 0.0006888367350780582,
+        "hi": 0.020372921641353032
+      },
+      "sample_recall": {
+        "x": 38,
+        "n": 40,
+        "estimate": 0.95,
+        "lo": 0.8308031360405823,
+        "hi": 0.9938863534006491
+      },
+      "kappa_error": 0.9577586517339479
+    },
+    "judge_2": {
+      "precision": {
+        "estimate": 0.45165550799111515,
+        "lo": 0.2210375585803853,
+        "hi": 1.0
+      },
+      "recall": {
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "miss_rate": {
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "flagged_exact": {
+        "x": 40,
+        "n": 50,
+        "estimate": 0.8,
+        "lo": 0.6628168916165122,
+        "hi": 0.899697762527429
+      },
+      "unflagged_exact": {
+        "x": 0,
+        "n": 341,
+        "estimate": 0.0,
+        "lo": 0.0,
+        "hi": 0.010759526030573452
+      },
+      "sample_recall": {
+        "x": 40,
+        "n": 40,
+        "estimate": 1.0,
+        "lo": 0.9119026971211976,
+        "hi": 1.0
+      },
+      "kappa_error": 0.874639307470343
+    }
+  },
+  "with_extended_review": {
+    "n_errors": 47,
+    "labels": {
+      "correct": 344,
+      "unsupported": 9,
+      "date_or_period_error": 7,
+      "scale_error": 7,
+      "metric_attribution_error": 7,
+      "entity_attribution_error": 6,
+      "currency_or_unit_error": 6,
+      "period_attribution_error": 4,
+      "value_error": 1
+    },
+    "primary": {
+      "aligner": {
+        "precision": {
+          "estimate": 0.3295025761841827,
+          "lo": 0.159306665933049,
+          "hi": 0.5394414518676351
+        },
+        "recall": {
+          "estimate": 0.11999800702523604,
+          "lo": 0.04002302234423057,
+          "hi": 0.41360149571669336
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 36,
+          "n": 116,
+          "estimate": 0.3103448275862069,
+          "lo": 0.22772603433915145,
+          "hi": 0.40292327043831444
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 36,
+          "n": 47,
+          "estimate": 0.7659574468085106,
+          "lo": 0.6197427018764016,
+          "hi": 0.8769665367144983
+        }
+      },
+      "aligner_trimmed_p95": {
+        "precision": {
+          "estimate": 0.3295025761841827,
+          "lo": 0.159306665933049,
+          "hi": 0.5394414518676351
+        },
+        "recall": {
+          "estimate": 0.11999800702523604,
+          "lo": 0.04002302234423057,
+          "hi": 0.41360149571669336
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 36,
+          "n": 116,
+          "estimate": 0.3103448275862069,
+          "lo": 0.22772603433915145,
+          "hi": 0.40292327043831444
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 36,
+          "n": 47,
+          "estimate": 0.7659574468085106,
+          "lo": 0.6197427018764016,
+          "hi": 0.8769665367144983
+        }
+      },
+      "aligner_ambiguous_as_error": {
+        "precision": {
+          "estimate": 0.3295025761841827,
+          "lo": 0.159306665933049,
+          "hi": 0.5394414518676351
+        },
+        "recall": {
+          "estimate": 0.11999800702523604,
+          "lo": 0.04002302234423057,
+          "hi": 0.41360149571669336
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 36,
+          "n": 116,
+          "estimate": 0.3103448275862069,
+          "lo": 0.22772603433915145,
+          "hi": 0.40292327043831444
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 36,
+          "n": 47,
+          "estimate": 0.7659574468085106,
+          "lo": 0.6197427018764016,
+          "hi": 0.8769665367144983
+        }
+      },
+      "error_rates": {
+        "frontier_a:claude-opus-5-5|P0-v1": {
+          "n_gold": 53,
+          "n_err": 3,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.002462649811196847,
+            "lo": 0.0,
+            "hi": 0.012218591823079659
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.002462649811196847,
+              "lo": 0.0,
+              "hi": 0.012218591823079659
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.0920245398773006,
+            "lo": 0.0,
+            "hi": 0.4565855386158173
+          },
+          "flagged_exact": {
+            "x": 3,
+            "n": 18,
+            "estimate": 0.16666666666666666,
+            "lo": 0.035785083121574676,
+            "hi": 0.41417749139477406
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P1-v2": {
+          "n_gold": 50,
+          "n_err": 2,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0010712096279805118,
+            "lo": 0.0,
+            "hi": 0.005257490340153291
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0010712096279805118,
+              "lo": 0.0,
+              "hi": 0.005257490340153291
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.042433537832310846,
+            "lo": 0.0,
+            "hi": 0.20826354564464591
+          },
+          "flagged_exact": {
+            "x": 2,
+            "n": 15,
+            "estimate": 0.13333333333333333,
+            "lo": 0.016575913440083623,
+            "hi": 0.40460269660337206
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P2-v2": {
+          "n_gold": 47,
+          "n_err": 0,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "flagged_exact": {
+            "x": 0,
+            "n": 12,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.2646484693970512
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P3-v1": {
+          "n_gold": 54,
+          "n_err": 4,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0029636415071464177,
+            "lo": 0.0,
+            "hi": 0.016123956386223593
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0029636415071464177,
+              "lo": 0.0,
+              "hi": 0.016123956386223593
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.11247443762781188,
+            "lo": 0.0,
+            "hi": 0.6119272261853457
+          },
+          "flagged_exact": {
+            "x": 4,
+            "n": 19,
+            "estimate": 0.21052631578947367,
+            "lo": 0.060524537709289755,
+            "hi": 0.45565308189150555
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P0-v1": {
+          "n_gold": 45,
+          "n_err": 7,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.011600840017205172,
+            "lo": 0.0013925918366479145,
+            "hi": 0.0473630929425376
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.009943577157604432,
+              "lo": 0.0009102551493823319,
+              "hi": 0.043416168530659466
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0016572628596007387,
+              "lo": 0.0,
+              "hi": 0.008235276493030555
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.23440695296523523,
+            "lo": 0.028138756216684834,
+            "hi": 0.9570202057095674
+          },
+          "flagged_exact": {
+            "x": 7,
+            "n": 10,
+            "estimate": 0.7,
+            "lo": 0.3475471499400027,
+            "hi": 0.9332604888222655
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P1-v2": {
+          "n_gold": 45,
+          "n_err": 7,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.06186929599058941,
+            "lo": 0.0033143751587963836,
+            "hi": 0.1401925317261879
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.005181107461719942,
+              "lo": 0.0,
+              "hi": 0.025277318124615093
+            },
+            "semantic": {
+              "estimate": 0.05668818852886947,
+              "lo": 0.0,
+              "hi": 0.12220597647651016
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 1.6410166520595968,
+            "lo": 0.08791024270883611,
+            "hi": 3.718456390582827
+          },
+          "flagged_exact": {
+            "x": 5,
+            "n": 10,
+            "estimate": 0.5,
+            "lo": 0.18708602844739855,
+            "hi": 0.8129139715526015
+          },
+          "unflagged_exact": {
+            "x": 2,
+            "n": 35,
+            "estimate": 0.05714285714285714,
+            "lo": 0.006996763628309519,
+            "hi": 0.19157140634523914
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P2-v2": {
+          "n_gold": 48,
+          "n_err": 14,
+          "few_errors": false,
+          "error_rate": {
+            "estimate": 0.13270474410145003,
+            "lo": 0.03010897953493703,
+            "hi": 0.29866110463168366
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.06346309301268127,
+              "lo": 0.0,
+              "hi": 0.2563943132873474
+            },
+            "semantic": {
+              "estimate": 0.06924165108876877,
+              "lo": 0.007086661295482011,
+              "hi": 0.13576598597052672
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 2.1485685071574645,
+            "lo": 0.48748223471166346,
+            "hi": 4.835500404069459
+          },
+          "flagged_exact": {
+            "x": 10,
+            "n": 16,
+            "estimate": 0.625,
+            "lo": 0.35434609430207814,
+            "hi": 0.8480163249188779
+          },
+          "unflagged_exact": {
+            "x": 4,
+            "n": 32,
+            "estimate": 0.125,
+            "lo": 0.03513065310331141,
+            "hi": 0.2899484201907557
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P3-v1": {
+          "n_gold": 49,
+          "n_err": 10,
+          "few_errors": false,
+          "error_rate": {
+            "estimate": 0.15423799982320185,
+            "lo": 0.0,
+            "hi": 0.47130961618757844
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.004228423254854585,
+              "lo": 0.0,
+              "hi": 0.022031045007214586
+            },
+            "semantic": {
+              "estimate": 0.1489524707546336,
+              "lo": 0.0,
+              "hi": 0.4621344578148035
+            },
+            "unsupported": {
+              "estimate": 0.0010571058137136462,
+              "lo": 0.0,
+              "hi": 0.005632642876692271
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 3.0583552439380672,
+            "lo": 0.0,
+            "hi": 9.345506540787527
+          },
+          "flagged_exact": {
+            "x": 5,
+            "n": 16,
+            "estimate": 0.3125,
+            "lo": 0.11016995471711757,
+            "hi": 0.5866206364513586
+          },
+          "unflagged_exact": {
+            "x": 5,
+            "n": 33,
+            "estimate": 0.15151515151515152,
+            "lo": 0.05108869935608122,
+            "hi": 0.3189898197104364
+          }
+        }
+      },
+      "prompt_differences": {
+        "frontier_a:claude-opus-5-5": {
+          "P1-P0": {
+            "estimate": -0.0013914401832163352,
+            "lo": -0.011856419899336489,
+            "hi": 0.0035637639406506712
+          },
+          "P2-P0": {
+            "estimate": -0.002462649811196847,
+            "lo": -0.01221809300874139,
+            "hi": 0.0
+          },
+          "P3-P0": {
+            "estimate": 0.0005009916959495707,
+            "lo": -0.008582307285951591,
+            "hi": 0.012182492002249693
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite": {
+          "P1-P0": {
+            "estimate": 0.05026845597338425,
+            "lo": -0.01880789923277495,
+            "hi": 0.1331788250992253
+          },
+          "P2-P0": {
+            "estimate": 0.12110390408424486,
+            "lo": 0.002031743890620556,
+            "hi": 0.2947838666729236
+          },
+          "P3-P0": {
+            "estimate": 0.14263715980599667,
+            "lo": -0.02853374724917161,
+            "hi": 0.4624820812977758
+          }
+        }
+      }
+    },
+    "by_generator": {
+      "frontier_a:claude-opus-5-5": {
+        "n_gold": 204,
+        "n_err": 9,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.0017019921059985184,
+          "lo": 0.0001275413894034232,
+          "hi": 0.00572871503895364
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0002924748339500559,
+            "lo": 0.0,
+            "hi": 0.0008391403525821889
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0014095172720484622,
+            "lo": 0.0,
+            "hi": 0.005306487495161642
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.06173312883435584,
+          "lo": 0.0046260667108882145,
+          "hi": 0.2077868060072805
+        },
+        "flagged_exact": {
+          "x": 9,
+          "n": 64,
+          "estimate": 0.140625,
+          "lo": 0.06637407166842632,
+          "hi": 0.2502368356240119
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 140,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.026005029351292668
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite": {
+        "n_gold": 187,
+        "n_err": 38,
+        "few_errors": false,
+        "error_rate": {
+          "estimate": 0.08558794398114325,
+          "lo": 0.02728133585391404,
+          "hi": 0.1786199265890045
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.01751908774918928,
+            "lo": 0.0020359153596610172,
+            "hi": 0.05044690700889651
+          },
+          "semantic": {
+            "estimate": 0.06741087102766256,
+            "lo": 0.01352152999161278,
+            "hi": 0.15454840739721293
+          },
+          "unsupported": {
+            "estimate": 0.0006579852042913874,
+            "lo": 0.0,
+            "hi": 0.0022199331976240143
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 1.7705868390300912,
+          "lo": 0.5643782519736926,
+          "hi": 3.695171031058899
+        },
+        "flagged_exact": {
+          "x": 27,
+          "n": 52,
+          "estimate": 0.5192307692307693,
+          "lo": 0.3763134894369867,
+          "hi": 0.6598808488794332
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 135,
+          "estimate": 0.08148148148148149,
+          "lo": 0.041377504876078997,
+          "hi": 0.14111548453907988
+        }
+      }
+    },
+    "recall_by_axis": {
+      "numerical": {
+        "n_err": 21,
+        "aligner": {
+          "estimate": 0.33228260124717324,
+          "lo": 0.09242370727062689,
+          "hi": 1.0,
+          "sample": "19/21"
+        },
+        "judge_1": {
+          "estimate": 0.9790995682861645,
+          "lo": 0.8150511577006094,
+          "hi": 1.0,
+          "sample": "19/21"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "21/21"
+        }
+      },
+      "semantic": {
+        "n_err": 17,
+        "aligner": {
+          "estimate": 0.02236281174388034,
+          "lo": 0.002293141101270958,
+          "hi": 0.11127325793506018,
+          "sample": "8/17"
+        },
+        "judge_1": {
+          "estimate": 0.3329505818520807,
+          "lo": 0.052016329564140984,
+          "hi": 0.9950561079644133,
+          "sample": "10/17"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "17/17"
+        }
+      },
+      "unsupported": {
+        "n_err": 9,
+        "aligner": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "9/9"
+        },
+        "judge_1": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "9/9"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "9/9"
+        }
+      }
+    }
+  },
+  "extended_and_derived_not_errors": {
+    "n_errors": 39,
+    "labels": {
+      "correct": 352,
+      "date_or_period_error": 7,
+      "scale_error": 7,
+      "metric_attribution_error": 7,
+      "entity_attribution_error": 6,
+      "currency_or_unit_error": 6,
+      "period_attribution_error": 4,
+      "unsupported": 1,
+      "value_error": 1
+    },
+    "primary": {
+      "aligner": {
+        "precision": {
+          "estimate": 0.24503438104541356,
+          "lo": 0.11053034641372876,
+          "hi": 0.4222450277874177
+        },
+        "recall": {
+          "estimate": 0.09206861631308119,
+          "lo": 0.029425357277617453,
+          "hi": 0.3458689866265928
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 28,
+          "n": 116,
+          "estimate": 0.2413793103448276,
+          "lo": 0.16677726705818277,
+          "hi": 0.3296271529336079
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 28,
+          "n": 39,
+          "estimate": 0.717948717948718,
+          "lo": 0.5512636766050791,
+          "hi": 0.8499858695294792
+        }
+      },
+      "aligner_trimmed_p95": {
+        "precision": {
+          "estimate": 0.24503438104541356,
+          "lo": 0.11053034641372876,
+          "hi": 0.4222450277874177
+        },
+        "recall": {
+          "estimate": 0.09206861631308119,
+          "lo": 0.029425357277617453,
+          "hi": 0.3458689866265928
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 28,
+          "n": 116,
+          "estimate": 0.2413793103448276,
+          "lo": 0.16677726705818277,
+          "hi": 0.3296271529336079
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 28,
+          "n": 39,
+          "estimate": 0.717948717948718,
+          "lo": 0.5512636766050791,
+          "hi": 0.8499858695294792
+        }
+      },
+      "aligner_ambiguous_as_error": {
+        "precision": {
+          "estimate": 0.24503438104541356,
+          "lo": 0.11053034641372876,
+          "hi": 0.4222450277874177
+        },
+        "recall": {
+          "estimate": 0.09206861631308119,
+          "lo": 0.029425357277617453,
+          "hi": 0.3458689866265928
+        },
+        "miss_rate": {
+          "estimate": 0.02864473860391541,
+          "lo": 0.0063317679737735265,
+          "hi": 0.0643806109777858
+        },
+        "flagged_exact": {
+          "x": 28,
+          "n": 116,
+          "estimate": 0.2413793103448276,
+          "lo": 0.16677726705818277,
+          "hi": 0.3296271529336079
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 275,
+          "estimate": 0.04,
+          "lo": 0.020134208930867318,
+          "hi": 0.07044262776418884
+        },
+        "sample_recall": {
+          "x": 28,
+          "n": 39,
+          "estimate": 0.717948717948718,
+          "lo": 0.5512636766050791,
+          "hi": 0.8499858695294792
+        }
+      },
+      "error_rates": {
+        "frontier_a:claude-opus-5-5|P0-v1": {
+          "n_gold": 53,
+          "n_err": 0,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "flagged_exact": {
+            "x": 0,
+            "n": 18,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.1853019681378522
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P1-v2": {
+          "n_gold": 50,
+          "n_err": 2,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0010712096279805118,
+            "lo": 0.0,
+            "hi": 0.005257490340153291
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0010712096279805118,
+              "lo": 0.0,
+              "hi": 0.005257490340153291
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.042433537832310846,
+            "lo": 0.0,
+            "hi": 0.20826354564464591
+          },
+          "flagged_exact": {
+            "x": 2,
+            "n": 15,
+            "estimate": 0.13333333333333333,
+            "lo": 0.016575913440083623,
+            "hi": 0.40460269660337206
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P2-v2": {
+          "n_gold": 47,
+          "n_err": 0,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "flagged_exact": {
+            "x": 0,
+            "n": 12,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.2646484693970512
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "frontier_a:claude-opus-5-5|P3-v1": {
+          "n_gold": 54,
+          "n_err": 0,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "flagged_exact": {
+            "x": 0,
+            "n": 19,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.17646691180696536
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P0-v1": {
+          "n_gold": 45,
+          "n_err": 7,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.011600840017205172,
+            "lo": 0.0013925918366479145,
+            "hi": 0.0473630929425376
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.009943577157604432,
+              "lo": 0.0009102551493823319,
+              "hi": 0.043416168530659466
+            },
+            "semantic": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            },
+            "unsupported": {
+              "estimate": 0.0016572628596007387,
+              "lo": 0.0,
+              "hi": 0.008235276493030555
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 0.23440695296523523,
+            "lo": 0.028138756216684834,
+            "hi": 0.9570202057095674
+          },
+          "flagged_exact": {
+            "x": 7,
+            "n": 10,
+            "estimate": 0.7,
+            "lo": 0.3475471499400027,
+            "hi": 0.9332604888222655
+          },
+          "unflagged_exact": {
+            "x": 0,
+            "n": 35,
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.10003243557210503
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P1-v2": {
+          "n_gold": 45,
+          "n_err": 7,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.06186929599058941,
+            "lo": 0.0033143751587963836,
+            "hi": 0.1401925317261879
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.005181107461719942,
+              "lo": 0.0,
+              "hi": 0.025277318124615093
+            },
+            "semantic": {
+              "estimate": 0.05668818852886947,
+              "lo": 0.0,
+              "hi": 0.12220597647651016
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 1.6410166520595968,
+            "lo": 0.08791024270883611,
+            "hi": 3.718456390582827
+          },
+          "flagged_exact": {
+            "x": 5,
+            "n": 10,
+            "estimate": 0.5,
+            "lo": 0.18708602844739855,
+            "hi": 0.8129139715526015
+          },
+          "unflagged_exact": {
+            "x": 2,
+            "n": 35,
+            "estimate": 0.05714285714285714,
+            "lo": 0.006996763628309519,
+            "hi": 0.19157140634523914
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P2-v2": {
+          "n_gold": 48,
+          "n_err": 14,
+          "few_errors": false,
+          "error_rate": {
+            "estimate": 0.13270474410145003,
+            "lo": 0.03010897953493703,
+            "hi": 0.29866110463168366
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.06346309301268127,
+              "lo": 0.0,
+              "hi": 0.2563943132873474
+            },
+            "semantic": {
+              "estimate": 0.06924165108876877,
+              "lo": 0.007086661295482011,
+              "hi": 0.13576598597052672
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 2.1485685071574645,
+            "lo": 0.48748223471166346,
+            "hi": 4.835500404069459
+          },
+          "flagged_exact": {
+            "x": 10,
+            "n": 16,
+            "estimate": 0.625,
+            "lo": 0.35434609430207814,
+            "hi": 0.8480163249188779
+          },
+          "unflagged_exact": {
+            "x": 4,
+            "n": 32,
+            "estimate": 0.125,
+            "lo": 0.03513065310331141,
+            "hi": 0.2899484201907557
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite|P3-v1": {
+          "n_gold": 49,
+          "n_err": 9,
+          "few_errors": true,
+          "error_rate": {
+            "estimate": 0.1531808940094882,
+            "lo": 0.0,
+            "hi": 0.4694829770646172
+          },
+          "error_rate_by_axis": {
+            "numerical": {
+              "estimate": 0.004228423254854585,
+              "lo": 0.0,
+              "hi": 0.022031045007214586
+            },
+            "semantic": {
+              "estimate": 0.1489524707546336,
+              "lo": 0.0,
+              "hi": 0.4621344578148035
+            },
+            "unsupported": {
+              "estimate": 0.0,
+              "lo": 0.0,
+              "hi": 0.0
+            }
+          },
+          "errors_per_summary": {
+            "estimate": 3.037394098743793,
+            "lo": 0.0,
+            "hi": 9.309286469554143
+          },
+          "flagged_exact": {
+            "x": 4,
+            "n": 16,
+            "estimate": 0.25,
+            "lo": 0.07266203825288216,
+            "hi": 0.5237708198961273
+          },
+          "unflagged_exact": {
+            "x": 5,
+            "n": 33,
+            "estimate": 0.15151515151515152,
+            "lo": 0.05108869935608122,
+            "hi": 0.3189898197104364
+          }
+        }
+      },
+      "prompt_differences": {
+        "frontier_a:claude-opus-5-5": {
+          "P1-P0": {
+            "estimate": 0.0010712096279805118,
+            "lo": 0.0,
+            "hi": 0.005299398837243816
+          },
+          "P2-P0": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "P3-P0": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "low_cost:gemini-3.5-flash-lite": {
+          "P1-P0": {
+            "estimate": 0.05026845597338425,
+            "lo": -0.01880789923277495,
+            "hi": 0.1331788250992253
+          },
+          "P2-P0": {
+            "estimate": 0.12110390408424486,
+            "lo": 0.002031743890620556,
+            "hi": 0.2947838666729236
+          },
+          "P3-P0": {
+            "estimate": 0.14158005399228302,
+            "lo": -0.029851519082250963,
+            "hi": 0.46009146469706375
+          }
+        }
+      }
+    },
+    "by_generator": {
+      "frontier_a:claude-opus-5-5": {
+        "n_gold": 204,
+        "n_err": 2,
+        "few_errors": true,
+        "error_rate": {
+          "estimate": 0.0002924748339500559,
+          "lo": 0.0,
+          "hi": 0.0008391403525821889
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.0002924748339500559,
+            "lo": 0.0,
+            "hi": 0.0008391403525821889
+          },
+          "semantic": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "unsupported": {
+            "estimate": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 0.01060838445807771,
+          "lo": 0.0,
+          "hi": 0.030436545101172253
+        },
+        "flagged_exact": {
+          "x": 2,
+          "n": 64,
+          "estimate": 0.03125,
+          "lo": 0.0038071813818723694,
+          "hi": 0.10837052222451712
+        },
+        "unflagged_exact": {
+          "x": 0,
+          "n": 140,
+          "estimate": 0.0,
+          "lo": 0.0,
+          "hi": 0.026005029351292668
+        }
+      },
+      "low_cost:gemini-3.5-flash-lite": {
+        "n_gold": 187,
+        "n_err": 37,
+        "few_errors": false,
+        "error_rate": {
+          "estimate": 0.08533463512315313,
+          "lo": 0.026935798877783964,
+          "hi": 0.17861434276629226
+        },
+        "error_rate_by_axis": {
+          "numerical": {
+            "estimate": 0.01751908774918928,
+            "lo": 0.0020359153596610172,
+            "hi": 0.05044690700889651
+          },
+          "semantic": {
+            "estimate": 0.06741087102766256,
+            "lo": 0.01352152999161278,
+            "hi": 0.15454840739721293
+          },
+          "unsupported": {
+            "estimate": 0.0004046763463012758,
+            "lo": 0.0,
+            "hi": 0.0016935967577055746
+          }
+        },
+        "errors_per_summary": {
+          "estimate": 1.7653465527315226,
+          "lo": 0.5572300113001117,
+          "hi": 3.695055516623736
+        },
+        "flagged_exact": {
+          "x": 26,
+          "n": 52,
+          "estimate": 0.5,
+          "lo": 0.3581204745925295,
+          "hi": 0.6418795254074704
+        },
+        "unflagged_exact": {
+          "x": 11,
+          "n": 135,
+          "estimate": 0.08148148148148149,
+          "lo": 0.041377504876078997,
+          "hi": 0.14111548453907988
+        }
+      }
+    },
+    "recall_by_axis": {
+      "numerical": {
+        "n_err": 21,
+        "aligner": {
+          "estimate": 0.33228260124717324,
+          "lo": 0.09242370727062689,
+          "hi": 1.0,
+          "sample": "19/21"
+        },
+        "judge_1": {
+          "estimate": 0.9790995682861645,
+          "lo": 0.8150511577006094,
+          "hi": 1.0,
+          "sample": "19/21"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "21/21"
+        }
+      },
+      "semantic": {
+        "n_err": 17,
+        "aligner": {
+          "estimate": 0.02236281174388034,
+          "lo": 0.002293141101270958,
+          "hi": 0.11127325793506018,
+          "sample": "8/17"
+        },
+        "judge_1": {
+          "estimate": 0.3329505818520807,
+          "lo": 0.052016329564140984,
+          "hi": 0.9950561079644133,
+          "sample": "10/17"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "17/17"
+        }
+      },
+      "unsupported": {
+        "n_err": 1,
+        "aligner": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "1/1"
+        },
+        "judge_1": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "1/1"
+        },
+        "judge_2": {
+          "estimate": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "sample": "1/1"
+        }
+      }
+    }
+  },
+  "sensitivity_aligner": {
+    "gpt_judge_as_reference": {
+      "precision": {
+        "estimate": 0.3295025761841827,
+        "lo": 0.159306665933049,
+        "hi": 0.5394414518676351
+      },
+      "recall": {
+        "estimate": 0.09495269357627731,
+        "lo": 0.03081012203503125,
+        "hi": 0.39504535901043125
+      },
+      "miss_rate": {
+        "estimate": 0.03723053113741316,
+        "lo": 0.006656545293554735,
+        "hi": 0.08458695451097835
+      },
+      "flagged_exact": {
+        "x": 36,
+        "n": 116,
+        "estimate": 0.3103448275862069,
+        "lo": 0.22772603433915145,
+        "hi": 0.40292327043831444
+      },
+      "unflagged_exact": {
+        "x": 14,
+        "n": 275,
+        "estimate": 0.05090909090909091,
+        "lo": 0.028108505255525326,
+        "hi": 0.08394233728144734
+      },
+      "sample_recall": {
+        "x": 36,
+        "n": 50,
+        "estimate": 0.72,
+        "lo": 0.5750946429838912,
+        "hi": 0.8376893992928247
+      }
+    },
+    "adjudicator_before_review": {
+      "precision": {
+        "estimate": 0.31781876687927363,
+        "lo": 0.1488704707479873,
+        "hi": 0.5295847577986467
+      },
+      "recall": {
+        "estimate": 0.23611814140132822,
+        "lo": 0.08890355742426247,
+        "hi": 0.6635472968016259
+      },
+      "miss_rate": {
+        "estimate": 0.012188571375190336,
+        "lo": 0.0021707166937334917,
+        "hi": 0.028668173334225184
+      },
+      "flagged_exact": {
+        "x": 34,
+        "n": 116,
+        "estimate": 0.29310344827586204,
+        "lo": 0.2122679089768297,
+        "hi": 0.3848144973255341
+      },
+      "unflagged_exact": {
+        "x": 5,
+        "n": 275,
+        "estimate": 0.01818181818181818,
+        "lo": 0.005929289945348664,
+        "hi": 0.04191790464272435
+      },
+      "sample_recall": {
+        "x": 34,
+        "n": 39,
+        "estimate": 0.8717948717948718,
+        "lo": 0.7257005895552842,
+        "hi": 0.9570316569982108
+      }
+    }
+  }
+}

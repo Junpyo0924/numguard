@@ -1,0 +1,72 @@
+{
+  "source_root": "~/dev/kmarket",
+  "inputs": {
+    "translations": {
+      "path": "data/translations.json",
+      "sha256": "017cdc4c7a7fd4639ec4c310592062895dafaf7cd01ffa297af4793aa2f9e0aa",
+      "bytes": 1669775
+    },
+    "doc_text": {
+      "path": "data/cache/doc_text.json",
+      "sha256": "09f201b777b8d62ff4e10e8a58e0132e897f8c58622d013f2756f73dab53e1c0",
+      "bytes": 3212800
+    },
+    "verify": {
+      "path": "data/verify.json",
+      "sha256": "fb666b62e7d393cdd5140d0fe67e4612dada6ee1b19785dee88e41fc988599d0",
+      "bytes": 38922
+    },
+    "companies": {
+      "path": "data/companies.json",
+      "sha256": "bde68afa21b57636386752ec8644072b6c9fb820760bbfbea9b0d58ce034d232",
+      "bytes": 305478
+    },
+    "live": {
+      "path": "data/live.json",
+      "sha256": "5cb0fbec53ae9d109f0c4d436b3c54b6fe466c8d208e875eacf73c467592b4f7",
+      "bytes": 31357
+    },
+    "rejected": {
+      "path": "data/translations_rejected.json",
+      "sha256": "9c6ab680b6ddc034d370d129707450e89dfc5e8a6326c98e02dbcec069defa23",
+      "bytes": 738
+    },
+    "weekly/20261201.json": {
+      "path": "data/weekly/20261201.json",
+      "sha256": "887d00ccd151887202f97a4b557615ec291d5c5b6dd5dba405633444dfb25225",
+      "bytes": 485877
+    },
+    "weekly/20261208.json": {
+      "path": "data/weekly/20261208.json",
+      "sha256": "d28c6eaaee761790f6311e22d06ec599cafcd3b10b03ed894eb27a863c33c0af",
+      "bytes": 304562
+    }
+  },
+  "outputs": {
+    "filings": {
+      "path": "data/raw/filings.parquet",
+      "rows": 689,
+      "sha256": "c599212f42b0e4bff8887192bf56bac08bc97b77f0dc861ce4d259b51886d316"
+    },
+    "texts": {
+      "path": "data/raw/texts.parquet",
+      "rows": 689,
+      "sha256": "5d727b6745fbba4da1095d1acd08e5486f5bba7290ddd737f3b75d5b7344e644"
+    },
+    "summaries": {
+      "path": "data/raw/summaries.parquet",
+      "rows": 689,
+      "sha256": "084c8101d83a7018ac82e1934fe3bd70c1917aef1e800e3abcd9f59230b1cc89"
+    },
+    "verifier": {
+      "path": "data/raw/verifier.parquet",
+      "rows": 689,
+      "sha256": "c97ae6f8bdfdaad4a36ed61c56e2ecd1f469f2cb39065ca39eaecd717f6f149a"
+    },
+    "rejected": {
+      "path": "data/raw/rejected.parquet",
+      "rows": 4,
+      "sha256": "0cf3a5aeedcd7c3c3fba43da6596c2cc9ca03bc315fbc80741e4231fa14a0b59"
+    }
+  }
+}

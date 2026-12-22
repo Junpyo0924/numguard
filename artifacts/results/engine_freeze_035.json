@@ -1,0 +1,28 @@
+{
+  "frozen_at": "2026-12-18T10:21:39",
+  "engine_version": [
+    "0.3.5"
+  ],
+  "code_commit": "76709c0",
+  "spans_dir": "data/eval_035",
+  "files_sha256": {
+    "generations.parquet": "2a64aadf98b9ba13e2a2b7d75493e37674eb03cced053200b2a72767e440a575",
+    "spans_en.parquet": "27c23aa2e1d69a330de833297f7f8cb8210d6f024f3d67c0ea4d63f7a4e7b65d",
+    "spans_ko.parquet": "db6cce9f848f345ceb1f996d47130b6be0ca7fb399bb4319d254ce09ca96e91c",
+    "text_stats.parquet": "240d4e2b7257fef133e27186d29f3ddb8bc254599ba385ddd92105169f1e7309"
+  },
+  "n_en_spans_by_run": {
+    "frontier_a:claude-opus-5-5|P0-v1": 18444,
+    "frontier_a:claude-opus-5-5|P1-v2": 6539,
+    "frontier_a:claude-opus-5-5|P2-v2": 4895,
+    "frontier_a:claude-opus-5-5|P3-v1": 6237,
+    "frontier_b:gpt-6.2-sol|P0-v1": 11235,
+    "low_cost:gemini-3.5-flash-lite|P0-v1": 9502,
+    "low_cost:gemini-3.5-flash-lite|P1-v2": 4316,
+    "low_cost:gemini-3.5-flash-lite|P2-v2": 2831,
+    "low_cost:gemini-3.5-flash-lite|P3-v1": 3367,
+    "open_weight:qwen3:14b|P0-v1": 18305,
+    "seoultape_prod|kmarket_translate_v1": 29747
+  },
+  "rule": "held-out evaluation uses this build only; no engine change before held-out gold labels are examined (docs/decisions.md 2026-12-18)"
+}

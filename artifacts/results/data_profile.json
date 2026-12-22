@@ -1,0 +1,252 @@
+{
+  "quality": {
+    "total_filings": 689,
+    "near_empty_text_lt_300_chars": 17,
+    "no_numbers_in_source": 0,
+    "amended_filing": 61,
+    "duplicate_source_text": 0,
+    "extreme_length_gt_40000_chars": 10,
+    "summary_marked_partial": 10,
+    "missing_company_metadata": 2,
+    "source_text_from_weekly_feed": 48
+  },
+  "truncated_at_60000": 7,
+  "by_category": [
+    {
+      "category": "supply_contract",
+      "n": 157
+    },
+    {
+      "category": "earnings",
+      "n": 152
+    },
+    {
+      "category": "rumor_response",
+      "n": 80
+    },
+    {
+      "category": "other_material",
+      "n": 69
+    },
+    {
+      "category": "dividend",
+      "n": 59
+    },
+    {
+      "category": "mna",
+      "n": 47
+    },
+    {
+      "category": "cancellation",
+      "n": 34
+    },
+    {
+      "category": "buyback",
+      "n": 26
+    },
+    {
+      "category": "valueup",
+      "n": 14
+    },
+    {
+      "category": "rights_issue",
+      "n": 12
+    },
+    {
+      "category": "tender_offer",
+      "n": 10
+    },
+    {
+      "category": "litigation",
+      "n": 9
+    },
+    {
+      "category": "control_change",
+      "n": 9
+    },
+    {
+      "category": "production_halt",
+      "n": 6
+    },
+    {
+      "category": "convertible",
+      "n": 3
+    },
+    {
+      "category": "unknown",
+      "n": 2
+    }
+  ],
+  "by_month": [
+    {
+      "rcept_month": "2026-09",
+      "n": 84
+    },
+    {
+      "rcept_month": "2026-10",
+      "n": 242
+    },
+    {
+      "rcept_month": "2026-11",
+      "n": 200
+    },
+    {
+      "rcept_month": "2026-12",
+      "n": 163
+    }
+  ],
+  "n_companies": 165,
+  "top_companies": [
+    {
+      "corp_name_en": "DAEWOO ENGINEERING & CONSTRUCTION CO.,LTD",
+      "n": 24
+    },
+    {
+      "corp_name_en": "HD Korea Shipbuilding & Offshore",
+      "n": 22
+    },
+    {
+      "corp_name_en": "Hyundai Engineering & Construction",
+      "n": 17
+    },
+    {
+      "corp_name_en": "HD Hyundai Heavy Industries",
+      "n": 15
+    },
+    {
+      "corp_name_en": "SK hynix",
+      "n": 14
+    },
+    {
+      "corp_name_en": "BNK Financial Group Inc.",
+      "n": 13
+    },
+    {
+      "corp_name_en": "Samsung Electronics",
+      "n": 13
+    },
+    {
+      "corp_name_en": "Celltrion",
+      "n": 12
+    },
+    {
+      "corp_name_en": "HANWHA SOLUTIONS CORPORATION",
+      "n": 12
+    },
+    {
+      "corp_name_en": "Hanwha Ocean",
+      "n": 12
+    }
+  ],
+  "text_len": {
+    "min": 207,
+    "p25": 612,
+    "p50": 933,
+    "p75": 1406,
+    "p95": 3110,
+    "max": 60000
+  },
+  "ko_spans_per_filing": {
+    "total": 53881,
+    "p50": 34,
+    "max": 2221,
+    "mean_table_share": 0.3060825738953425
+  },
+  "en_spans": {
+    "total": 29747,
+    "flag_rate": 0.003664235048912495
+  },
+  "en_status": [
+    {
+      "status": "exact",
+      "n": 28717
+    },
+    {
+      "status": "within_rounding",
+      "n": 921
+    },
+    {
+      "status": "scale_mismatch",
+      "n": 54
+    },
+    {
+      "status": "unsupported",
+      "n": 46
+    },
+    {
+      "status": "sign_mismatch",
+      "n": 9
+    }
+  ],
+  "en_qtype": [
+    {
+      "qtype": "currency",
+      "n": 8111
+    },
+    {
+      "qtype": "date",
+      "n": 6039
+    },
+    {
+      "qtype": "plain",
+      "n": 6003
+    },
+    {
+      "qtype": "percent",
+      "n": 4383
+    },
+    {
+      "qtype": "period",
+      "n": 2926
+    },
+    {
+      "qtype": "count",
+      "n": 817
+    },
+    {
+      "qtype": "year",
+      "n": 750
+    },
+    {
+      "qtype": "ordinal",
+      "n": 694
+    },
+    {
+      "qtype": "ratio",
+      "n": 14
+    },
+    {
+      "qtype": "percentage_point",
+      "n": 10
+    }
+  ],
+  "ko_unit_source": [
+    {
+      "unit_source": "none",
+      "n": 35379
+    },
+    {
+      "unit_source": "header",
+      "n": 9654
+    },
+    {
+      "unit_source": "inline",
+      "n": 5055
+    },
+    {
+      "unit_source": "label",
+      "n": 3793
+    }
+  ],
+  "filings_any_flag": 53,
+  "legacy_verifier": {
+    "ok": 689,
+    "not_ok": 0,
+    "n": 689
+  },
+  "rejected_total": 4,
+  "date_range": {
+    "lo": "2026-09-08",
+    "hi": "2026-12-14"
+  }
+}

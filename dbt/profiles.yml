@@ -1,0 +1,11 @@
+numguard:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/numguard.duckdb
+      threads: 4
+    ci:
+      type: duckdb
+      path: ":memory:"
+      threads: 2

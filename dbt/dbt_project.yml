@@ -1,0 +1,16 @@
+name: numguard
+version: "0.1.0"
+config-version: 2
+profile: numguard
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: target
+clean-targets: ["target"]
+vars:
+  data_root: "../data"
+models:
+  numguard:
+    staging: {+materialized: table}
+    intermediate: {+materialized: table}
+    marts: {+materialized: table}
